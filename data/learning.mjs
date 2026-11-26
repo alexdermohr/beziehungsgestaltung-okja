@@ -1,0 +1,563 @@
+/* Eigenständig formulierte Lernfragen zum PT2-Reader. */
+export const questions = [
+  {
+    "id": "q01",
+    "topic": "okja",
+    "level": "Wissen",
+    "operator": "Nennen (I)",
+    "prompt": "Nenne die fünf Prinzipien der OKJA nach dem KVJS.",
+    "answer": "Offenheit; Freiwilligkeit; Partizipation; Lebenswelt- und Sozialraumorientierung; Geschlechtergerechtigkeit. Parteilichkeit und Respekt prägen ihre Umsetzung.",
+    "criteria": "Alle fünf Prinzipien korrekt; keine zusätzlichen Praxisorientierungen als Teil dieses konkreten Katalogs.",
+    "sources": [
+      "kvjs-kinderschutz"
+    ]
+  },
+  {
+    "id": "q02",
+    "topic": "okja",
+    "level": "Transfer",
+    "operator": "Erklären (II)",
+    "prompt": "Ein Jugendhaus führt eine verpflichtende Anmeldung für den offenen Treff ein. Erkläre das Spannungsfeld.",
+    "answer": "Eine Anmeldung kann Organisation erleichtern, erhöht aber Zugangshürden. Offenheit und Niedrigschwelligkeit verlangen möglichst voraussetzungslosen Zugang. Verhältnismäßige Regeln zum Schutz oder zur Kapazität bleiben möglich; Alternativen mit Jugendlichen aushandeln.",
+    "criteria": "Prinzipien; legitimes Gegeninteresse; konkrete Alternative.",
+    "sources": [
+      "agjf-okja",
+      "kvjs-kinderschutz",
+      "outlaw-okja"
+    ]
+  },
+  {
+    "id": "q03",
+    "topic": "okja",
+    "level": "Wissen",
+    "operator": "Beschreiben (I–II)",
+    "prompt": "Unterscheide die drei Zieldimensionen der OKJA und gib je ein Beispiel.",
+    "answer": "Individuell: selbstbestimmte Persönlichkeitsentwicklung. Institutionell: gestaltbare Räume, Mitwirkung und wohnortnahe Angebote. Gesellschaftlich: Demokratiebildung, Teilhabe und Mitverantwortung.",
+    "criteria": "Drei Ebenen und konkrete Beispiele; § 11 als Auftragsbezug.",
+    "sources": [
+      "agjf-okja"
+    ]
+  },
+  {
+    "id": "q04",
+    "topic": "okja",
+    "level": "Transfer",
+    "operator": "Erörtern (III)",
+    "prompt": "Die Kommune verlangt mehr verpflichtende Gewaltprävention statt offener Zeit. Erörtere den Konflikt.",
+    "answer": "Prävention kann relevante Bedarfe aufgreifen. Ein verpflichtendes Standardprogramm kann Freiwilligkeit, Eigensinn und Vertrauen verdrängen. Interessen und Bedarfe gemeinsam ermitteln, freiwillige Angebote und klare Schutzregeln verbinden, offene Zeit erhalten.",
+    "criteria": "Beide Seiten; Eigenständigkeit der OKJA; begründeter Ausgleich.",
+    "sources": [
+      "agjf-okja",
+      "lvr-wissen-was-wirkt"
+    ]
+  },
+  {
+    "id": "q05",
+    "topic": "okja",
+    "level": "Wissen",
+    "operator": "Nennen (I)",
+    "prompt": "Nenne fünf Kompetenzdimensionen, die OKJA fördern kann.",
+    "answer": "Personale, soziale, kulturelle, instrumentelle und politische Kompetenzen. Beispiele: Selbstvertrauen, Konfliktfähigkeit, Ausdruck, Medienkompetenz und demokratische Mitentscheidung.",
+    "criteria": "Alle fünf Dimensionen; Leistungen nicht als garantierte Effekte behaupten.",
+    "sources": [
+      "agjf-okja"
+    ]
+  },
+  {
+    "id": "q06",
+    "topic": "beziehung",
+    "level": "Wissen",
+    "operator": "Erklären (II)",
+    "prompt": "Warum ist Beziehungsarbeit in der OKJA Querschnittsaufgabe und kein Selbstzweck?",
+    "answer": "Verlässlicher persönlicher Kontakt ermöglicht freiwillige Teilnahme, gemeinsame Aktivitäten, Beratung und Entwicklung. Beziehung entsteht zugleich durch das gemeinsame Tun. Fachliches Ziel ist die Entwicklung und Handlungsfähigkeit der Jugendlichen, nicht Bindung an die Fachkraft um ihrer selbst willen.",
+    "criteria": "Kontakt und Aktivität verbinden; Entwicklungsziel; Freiwilligkeit.",
+    "sources": [
+      "simon-beziehungsarbeit",
+      "schroeder-beziehungsarbeit"
+    ]
+  },
+  {
+    "id": "q07",
+    "topic": "beziehung",
+    "level": "Transfer",
+    "operator": "Fachwissenschaftlich einordnen (I–II)",
+    "prompt": "Ein Jugendlicher beschimpft eine Fachkraft, nachdem sie eine Grenze gesetzt hat. Ordne eine konstruktive Reaktion mit Containment ein.",
+    "answer": "Die Fachkraft nimmt den Affekt wahr, hält ihn aus, verarbeitet ihn und spiegelt ihn in verstehbarer Form zurück. Sie bleibt ruhig und verlässlich, unterscheidet Gefühl und verletzendes Verhalten und setzt eine Grenze. Später wird der Konflikt gemeinsam bearbeitet.",
+    "criteria": "Nicht bloß schlucken oder zurückschlagen; Halten, Verarbeiten, Zurückgeben; Schutz anderer.",
+    "sources": [
+      "schroeder-beziehungsarbeit"
+    ]
+  },
+  {
+    "id": "q08",
+    "topic": "beziehung",
+    "level": "Wissen",
+    "operator": "Erklären (II)",
+    "prompt": "Was sind diffuse und spezifische Beziehungsanteile?",
+    "answer": "Diffuse Anteile beziehen sich auf die Person als Ganzes, inklusive emotionaler Erwartungen. Spezifische Anteile betreffen fachliche Rolle, konkrete Themen und Aufgaben. Professionelle OKJA-Beziehungen enthalten beides. Arbeitsbündnis und Praxisreflexion machen Grenzen und Verstrickungen bearbeitbar.",
+    "criteria": "Beide Anteile; Mischung; Reflexion/Supervision.",
+    "sources": [
+      "schroeder-beziehungsarbeit"
+    ]
+  },
+  {
+    "id": "q09",
+    "topic": "beziehung",
+    "level": "Transfer",
+    "operator": "Analysieren (II–III)",
+    "prompt": "Eine Fachkraft entscheidet ständig für einen Jugendlichen, weil sie ihn für hilflos hält. Analysiere den Machtaspekt.",
+    "answer": "Institutionelle und persönliche Macht können zur Entmündigung führen. Expertise wird problematisch, wenn sie die Perspektive und Entscheidungsmöglichkeiten des Jugendlichen verdrängt. Ressourcen, echte Wahlmöglichkeiten und transparente Grenzen stärken seine Handlungsfähigkeit; Selbstreflexion und Teamberatung helfen.",
+    "criteria": "Machtasymmetrie; Expertokratie; Beteiligung statt Bevormundung.",
+    "sources": [
+      "simon-beziehungsarbeit"
+    ]
+  },
+  {
+    "id": "q10",
+    "topic": "beziehung",
+    "level": "Transfer",
+    "operator": "Begründen (II–III)",
+    "prompt": "Warum können Konflikte bei verlässlicher Beziehung entwicklungsförderlich sein?",
+    "answer": "Jugendliche erproben Autonomie, Grenzen und Identität im Kontakt mit Erwachsenen. Ein Gegenüber, das Konflikte nicht vermeidet und dennoch zuverlässig bleibt, ermöglicht Aushandlung, Perspektivwechsel und Lernen. Abwertung und Gewalt werden begrenzt; Beziehung bleibt bestehen.",
+    "criteria": "Ablösung; verlässliches Gegenüber; klare Grenze; keine Konfliktverherrlichung.",
+    "sources": [
+      "simon-beziehungsarbeit",
+      "schroeder-beziehungsarbeit"
+    ]
+  },
+  {
+    "id": "q11",
+    "topic": "beduerfnisse",
+    "level": "Wissen",
+    "operator": "Nennen (I)",
+    "prompt": "Nenne die vier psychischen Grundbedürfnisse nach Grawe in der Darstellung von Borg-Laufs.",
+    "answer": "Bindung; Orientierung und Kontrolle; Selbstwertschutz und Selbstwerterhöhung; Lustgewinn und Unlustvermeidung.",
+    "criteria": "Alle vier ohne Verwechslung mit körperlichen Bedürfnissen oder Maslows Hierarchie.",
+    "sources": [
+      "borg-laufs"
+    ]
+  },
+  {
+    "id": "q12",
+    "topic": "beduerfnisse",
+    "level": "Transfer",
+    "operator": "Arbeitshypothese entwickeln (III)",
+    "prompt": "Lea (15) verweigert Aufgaben, bei denen sie vor anderen scheitern könnte. Entwickle eine Arbeitshypothese.",
+    "answer": "Die Verweigerung könnte der Vermeidung weiterer Selbstwertverletzungen dienen. Das Verhalten ist nicht automatisch Faulheit. Wenn Lea kleinschrittige, selbst gewählte Erfolgserfahrungen ohne Bloßstellung machen kann, könnte ihre Beteiligung wachsen. Mit ihr klären und im Verlauf prüfen.",
+    "criteria": "Beobachtung; mögliches Bedürfnis; Handlungsbedarf; überprüfbare Vermutung.",
+    "sources": [
+      "borg-laufs",
+      "operatorenliste"
+    ]
+  },
+  {
+    "id": "q13",
+    "topic": "beduerfnisse",
+    "level": "Transfer",
+    "operator": "Analysieren (II–III)",
+    "prompt": "Ein Jugendlicher bleibt in einer riskanten Peergruppe. Warum kann ein bloßes Kontaktverbot scheitern?",
+    "answer": "Die Gruppe kann trotz Risiken Zugehörigkeit, Anerkennung, Einfluss und angenehme Erfahrungen bieten, die anderswo fehlen. Ein Verbot kann diese Ressourcen entziehen. Alternativen und Schutz gemeinsam entwickeln; Gefahren nicht verharmlosen.",
+    "criteria": "Ressourcen und Risiken; mindestens zwei Bedürfnisse; realistische Alternativen.",
+    "sources": [
+      "borg-laufs"
+    ]
+  },
+  {
+    "id": "q14",
+    "topic": "beduerfnisse",
+    "level": "Transfer",
+    "operator": "Fachwissenschaftlich einordnen (I–II)",
+    "prompt": "Eine Jugendliche misstraut neuen Fachkräften und prüft wiederholt ihre Verlässlichkeit. Ordne dies ein.",
+    "answer": "Möglicherweise versucht sie, sich vor erneuten Bindungsverletzungen zu schützen. Frühere Erfahrungen können neue Beziehungen beeinflussen, sind aber veränderbar. Konstant und transparent bleiben, Grenzen einhalten und Nähe nicht erzwingen. Aus Verhalten allein keinen Bindungsstil diagnostizieren.",
+    "criteria": "Bindungsbedürfnis; vorsichtige Deutung; Verlässlichkeit; keine Diagnose.",
+    "sources": [
+      "borg-laufs",
+      "schroeder-beziehungsarbeit"
+    ]
+  },
+  {
+    "id": "q15",
+    "topic": "kommunikation",
+    "level": "Wissen",
+    "operator": "Erklären (II)",
+    "prompt": "Was bedeuten Empathie, Kongruenz und bedingungsfreie Wertschätzung nach Rogers?",
+    "answer": "Empathie: die Sicht und Gefühle des Gegenübers nachvollziehen. Kongruenz: authentisch und stimmig auftreten. Wertschätzung: die Person achten, ohne jede Handlung gutzuheißen. Die drei Grundhaltungen wirken zusammen.",
+    "criteria": "Alle drei erläutern; Person und Verhalten unterscheiden.",
+    "sources": [
+      "simon-beziehungsarbeit",
+      "aktives-zuhoeren"
+    ]
+  },
+  {
+    "id": "q16",
+    "topic": "kommunikation",
+    "level": "Transfer",
+    "operator": "Planen (III)",
+    "prompt": "Ein Jugendlicher sagt: 'Hier versteht mich sowieso keiner.' Formuliere eine kurze beziehungsförderliche Gesprächssequenz.",
+    "answer": "Zuwendung und störungsarmen Rahmen anbieten. Gefühle vorsichtig spiegeln: 'Du hast den Eindruck, dass dich niemand ernst nimmt?' Offen fragen: 'Was ist passiert?' In eigenen Worten zusammenfassen und prüfen, ob man richtig verstanden hat. Gemeinsam nächsten Schritt besprechen.",
+    "criteria": "Offene Frage, Paraphrase, Gefühlsreflexion, keine vorschnelle Lösung.",
+    "sources": [
+      "aktives-zuhoeren",
+      "dialogische-haltung"
+    ]
+  },
+  {
+    "id": "q17",
+    "topic": "kommunikation",
+    "level": "Wissen",
+    "operator": "Vergleichen (II–III)",
+    "prompt": "Unterscheide dialogische Haltung und aktives Zuhören.",
+    "answer": "Dialogische Haltung ist eine partnerschaftliche, respektvolle und selbstreflexive Grundorientierung, die Perspektiven und gemeinsame Lösungen ermöglicht. Aktives Zuhören konkretisiert sie im Gespräch: Aufmerksamkeit, Verständnisfragen, Paraphrase und Gefühlsreflexion. Es ist mehr als ein technischer Trick.",
+    "criteria": "Grundhaltung und konkrete Gesprächspraxis; Selbstreflexion; nonverbale Zuwendung.",
+    "sources": [
+      "dialogische-haltung",
+      "aktives-zuhoeren"
+    ]
+  },
+  {
+    "id": "q18",
+    "topic": "kommunikation",
+    "level": "Transfer",
+    "operator": "Erörtern (III)",
+    "prompt": "Ein Jugendlicher bittet: 'Versprich, dass du das niemandem sagst.' Was sagst du und warum?",
+    "answer": "Keine uneingeschränkte Geheimhaltung zusagen. Erklären, dass Informationen vertraulich behandelt werden, aber bei ernsthafter Gefahr Hilfe nötig sein kann. Gemeinsam besprechen, welche Personen wozu einbezogen werden. Wünsche ernst nehmen, Schutz nicht vom Einverständnis abhängig machen.",
+    "criteria": "Vertrauen und Schutzpflicht abwägen; Transparenz; altersgerechte Beteiligung.",
+    "sources": [
+      "kvjs-kinderschutz",
+      "pjw-schutzkonzepte",
+      "dialogische-haltung"
+    ]
+  },
+  {
+    "id": "q19",
+    "topic": "konzept",
+    "level": "Wissen",
+    "operator": "Definieren (I)",
+    "prompt": "Unterscheide Leitbild/Leitlinien, Konzept und Konzeption als Arbeitsbegriffe.",
+    "answer": "Leitbild bzw. Leitlinien formulieren Werte und verbindliche Orientierung. Konzept beschreibt einen begründeten Handlungsentwurf. Konzeption konkretisiert das Zusammenwirken von Zielen, Methoden und Bedingungen in einer bestimmten Einrichtung. Sturzenhecker/Deinet verwenden Konzept und Konzeption auch synonym; von Spiegel unterscheidet stärker.",
+    "criteria": "Keine allgemeingültige Trennschärfe vortäuschen; Praxisbezug.",
+    "sources": [
+      "sturzenhecker-konzepte",
+      "pjw-schutzkonzepte"
+    ]
+  },
+  {
+    "id": "q20",
+    "topic": "konzept",
+    "level": "Wissen",
+    "operator": "Nennen (I)",
+    "prompt": "Nenne nach Christina Breede vier formale und drei fachlich-inhaltliche Ansprüche an Konzeptionen.",
+    "answer": "Formal: Rechtsgrundlagen einbeziehen; bedarfsbezogene Ziele operationalisieren; Beteiligung ermöglichen; Planung reflektierbar und revidierbar machen. Fachlich: Beziehungsarbeit, Subjekt-/Bildungsorientierung, Sozialraum-/Aneignungsorientierung.",
+    "criteria": "Vier plus drei; richtige Zuordnung zu Breedes Kapitel.",
+    "sources": [
+      "sturzenhecker-konzepte"
+    ]
+  },
+  {
+    "id": "q21",
+    "topic": "konzept",
+    "level": "Transfer",
+    "operator": "Ziele ableiten (II)",
+    "prompt": "Jugendliche wünschen mehr Einfluss auf die Raumgestaltung. Unterscheide Wirkungsziel und Handlungsziel.",
+    "answer": "Wirkungsziel: Jugendliche erleben Einfluss und übernehmen Mitverantwortung. Handlungsziel: Das Team ermöglicht innerhalb der nächsten vier Wochen zwei offene Planungsrunden mit realem Entscheidungsbudget und dokumentiert gemeinsame Entscheidungen. Wirkung anschließend anhand von Rückmeldungen prüfen; Durchführung garantiert sie nicht.",
+    "criteria": "Wirkung bei Adressaten; konkrete Handlung der Fachkräfte; Überprüfung.",
+    "sources": [
+      "sturzenhecker-konzepte",
+      "outlaw-okja"
+    ]
+  },
+  {
+    "id": "q22",
+    "topic": "konzept",
+    "level": "Transfer",
+    "operator": "Planen (III)",
+    "prompt": "Das Team will wegen wiederholter Streitigkeiten sein Konzept überarbeiten. Plane eine sinnvolle Abfolge.",
+    "answer": "Ausgangslage und Sozialraum erfassen; Jugendliche und Team beteiligen; Rechtsauftrag und Bedürfnisse klären; Wirkungs- und Handlungsziele aushandeln; Methoden, Zuständigkeiten und Ressourcen planen; umsetzen, beobachten, auswerten und überarbeiten.",
+    "criteria": "Bedarfsanalyse; Beteiligung; Ziel-Mittel-Bezug; Verantwortlichkeiten; Rückkopplung.",
+    "sources": [
+      "sturzenhecker-konzepte",
+      "pt2-basiskompetenzen"
+    ]
+  },
+  {
+    "id": "q23",
+    "topic": "konzept",
+    "level": "Transfer",
+    "operator": "Methodisches Vorgehen begründen (II–III)",
+    "prompt": "Wie konkretisiert das Outlaw-Grundkonzept die Prinzipien in Settings? Nenne und begründe zwei.",
+    "answer": "Offener Treff ermöglicht freiwilligen, niedrigschwelligen Kontakt und selbstbestimmte Aneignung. Themenprojekte vertiefen Interessen und Beziehungen; mobile Arbeit erreicht Jugendliche außerhalb der Einrichtung; Events eröffnen Selbstorganisation. Zwei Settings mit je einem Wirkungszusammenhang auswählen.",
+    "criteria": "Nicht nur Angebote aufzählen; Umsetzung und mögliche Wirkung begründen.",
+    "sources": [
+      "outlaw-okja"
+    ]
+  },
+  {
+    "id": "q24",
+    "topic": "praevention",
+    "level": "Transfer",
+    "operator": "Erklären (II)",
+    "prompt": "Warum können gemeinsames Essen, offene Beratung und Freizeitangebote präventiv wirken?",
+    "answer": "Sie mindern Zugangsbarrieren, ermöglichen Teilhabe, verlässliche Beziehungen und alltagsnahe Unterstützung. Bedarfe können früher sichtbar werden. LVR beschreibt plausible Wirkungszusammenhänge, aber begrenzte Wirkungsanalysen. Keine garantierte Verhinderung einer Gefährdung behaupten.",
+    "criteria": "Konkrete Alltagsangebote; Mechanismus; Grenze der Evidenz.",
+    "sources": [
+      "lvr-wissen-was-wirkt",
+      "agjf-okja"
+    ]
+  },
+  {
+    "id": "q25",
+    "topic": "praevention",
+    "level": "Transfer",
+    "operator": "Methodisches Vorgehen begründen (II–III)",
+    "prompt": "Entwickle eine präventive Beteiligungsmethode zur Grenzachtung im Jugendhaus.",
+    "answer": "Gemeinsam eine Verhaltensampel entwickeln: erwünschtes, grenzverletzendes und unzulässiges Verhalten besprechen, Regeln transparent machen, Beschwerden über mehrere verständliche Wege ermöglichen. Jugendliche und Team einbeziehen; Erwachsene bleiben für Schutz verantwortlich.",
+    "criteria": "Echte Mitwirkung; zugängliche Beschwerde; Schutzverantwortung nicht delegieren.",
+    "sources": [
+      "pjw-schutzkonzepte",
+      "paritaetische-kinder-jugendschutz-2022"
+    ]
+  },
+  {
+    "id": "q26",
+    "topic": "praevention",
+    "level": "Wissen",
+    "operator": "Beschreiben (I–II)",
+    "prompt": "Wodurch unterscheidet sich ein Schutzkonzept von einer bloßen Liste mit Verboten?",
+    "answer": "Es verankert eine präventive Haltung, Beteiligung und Beschwerdemöglichkeiten, klare Zuständigkeiten, Wissen über Gefährdungen, Handlungsschritte für unterschiedliche Kontexte und laufende Reflexion. Regeln werden im Alltag gelebt und überprüft.",
+    "criteria": "Prävention und Intervention; Organisation und Alltag; Beteiligung.",
+    "sources": [
+      "pjw-schutzkonzepte",
+      "paritaetische-kinder-jugendschutz-2022"
+    ]
+  },
+  {
+    "id": "q27",
+    "topic": "praevention",
+    "level": "Transfer",
+    "operator": "Antizipieren und beschreiben (I–II)",
+    "prompt": "Woran würdest du erkennen, dass ein gemeinsam entwickelter Beschwerdeweg nutzbar ist?",
+    "answer": "Jugendliche können Ansprechpersonen und alternative Meldewege benennen, wissen was nach einer Beschwerde passiert, nutzen sie ohne Angst und berichten von ernst genommenen Anliegen. Team reagiert nachvollziehbar. Ausbleibende Beschwerden allein beweisen keine Sicherheit.",
+    "criteria": "Beobachtbare Kriterien; Perspektive Jugendlicher; keine Scheinkausalität.",
+    "sources": [
+      "pjw-schutzkonzepte",
+      "paritaetische-kinder-jugendschutz-2022",
+      "operatorenliste"
+    ]
+  },
+  {
+    "id": "q28",
+    "topic": "schutz",
+    "level": "Wissen",
+    "operator": "Definieren (I)",
+    "prompt": "Was ist Kindeswohlgefährdung, und warum ist nicht jede Belastung eine solche?",
+    "answer": "Unbestimmter Rechtsbegriff: erhebliche Gefährdung körperlichen, geistigen oder seelischen Wohls. Für familiengerichtliches Eingreifen nach § 1666 BGB kommt fehlende Bereitschaft oder Fähigkeit der Sorgeberechtigten zur Abwendung hinzu. Entscheidend sind konkrete Schädigung bzw. erhebliche Gefahr, nicht die ideale Erziehung. Auch Jugendliche unter 18 sind erfasst.",
+    "criteria": "Schwelle; Einzelfall; Abgrenzung Hilfebedarf und Jugendschutzgesetz.",
+    "sources": [
+      "kinderschutz-krisenintervention",
+      "pjw-schutzkonzepte"
+    ]
+  },
+  {
+    "id": "q29",
+    "topic": "schutz",
+    "level": "Wissen",
+    "operator": "Nennen (I)",
+    "prompt": "Welche Gefährdungsformen sind besonders im Jugendalter zu beachten?",
+    "answer": "Körperliche, seelische und sexualisierte Gewalt, Vernachlässigung, hochstrittige Erwachsenenkonflikte, Partnerschaftsgewalt, massive Autonomiekonflikte sowie Gefährdung als Transaktion. Mehrere Formen können zusammenwirken.",
+    "criteria": "Jugendspezifische Formen; keine automatische Zuordnung einzelner Symptome.",
+    "sources": [
+      "pjw-schutzkonzepte"
+    ]
+  },
+  {
+    "id": "q30",
+    "topic": "schutz",
+    "level": "Transfer",
+    "operator": "Analysieren (II–III)",
+    "prompt": "Ein 16-Jähriger trinkt gelegentlich Alkohol. Wann könnte eine Gefährdung als Transaktion vorliegen?",
+    "answer": "Riskantes Verhalten allein begründet noch keine Kindeswohlgefährdung. Wenn erhebliche Entwicklungsbeeinträchtigung wahrscheinlich ist und Sorgeberechtigte auf die konkrete Problemdynamik gar nicht oder unzureichend reagieren, kann eine Gefährdung als Transaktion vorliegen. Häufigkeit, Folgen, Schutzfaktoren und Elternreaktion klären.",
+    "criteria": "Keine Gleichsetzung Konsum/Abhängigkeit/Gefährdung; Elternreaktion; Einzelfall.",
+    "sources": [
+      "pjw-schutzkonzepte",
+      "kinderschutz-krisenintervention"
+    ]
+  },
+  {
+    "id": "q31",
+    "topic": "schutz",
+    "level": "Wissen",
+    "operator": "Beschreiben (I–II)",
+    "prompt": "Beschreibe das Schutzverfahren nach § 8a Abs. 4 SGB VIII in der OKJA.",
+    "answer": "Anhaltspunkte wahrnehmen und dokumentieren; kollegial ersteinschätzen; bei gewichtigen Anhaltspunkten Gefährdung mit IseF einschätzen; Jugendlichem und Sorgeberechtigten Beteiligung ermöglichen, soweit wirksamer Schutz nicht gefährdet wird; auf geeignete Hilfen hinwirken; Jugendamt informieren, wenn Gefahr nicht anders abwendbar ist. Bei akuter Gefahr unmittelbar Schutz organisieren und Jugendamt/Notdienste einschalten. Verfahren nach Trägervereinbarung, nicht starr linear.",
+    "criteria": "IseF; Beteiligungsausnahme; Jugendamt bei fortbestehender Gefahr; akute Gefahr; Dokumentation.",
+    "sources": [
+      "pjw-schutzkonzepte",
+      "kvjs-kinderschutz"
+    ]
+  },
+  {
+    "id": "q32",
+    "topic": "schutz",
+    "level": "Wissen",
+    "operator": "Erklären (II)",
+    "prompt": "Welche Rolle übernimmt die insoweit erfahrene Fachkraft?",
+    "answer": "Sie berät Fachkräfte und Team bei Gefährdungseinschätzung und Handlungsschritten, z. B. Risiko-/Schutzfaktoren, Gesprächen und Hinzuziehung des Jugendamts. Die Fallverantwortung verbleibt beim zuständigen Träger bzw. dessen Fachkräften; die IseF übernimmt weder die Elterngespräche noch die Meldung. § 8b regelt den Beratungsanspruch.",
+    "criteria": "Beratung statt Fallübernahme; § 8a und § 8b unterscheiden.",
+    "sources": [
+      "pjw-schutzkonzepte"
+    ]
+  },
+  {
+    "id": "q33",
+    "topic": "schutz",
+    "level": "Transfer",
+    "operator": "Analysieren (II–III)",
+    "prompt": "Eine Jugendliche berichtet von Angst vor Gewalt zu Hause. Warum ist eine vorherige Elterninformation nicht immer richtig?",
+    "answer": "Grundsätzlich sind Jugendliche und Sorgeberechtigte einzubeziehen. Wenn Kontaktaufnahme den wirksamen Schutz gefährden könnte, muss sie unterbleiben bzw. fachlich abgestimmt werden. Konkrete aktuelle Gefahr klären, IseF bzw. spezialisierte Beratung nutzen; bei akuter Gefahr sofort Jugendamt einschalten. Jugendliche transparent begleiten.",
+    "criteria": "Beteiligung als Regel; Schutzvorbehalt; Dringlichkeit; keine eigenmächtige Konfrontation.",
+    "sources": [
+      "pjw-schutzkonzepte",
+      "kvjs-kinderschutz"
+    ]
+  },
+  {
+    "id": "q34",
+    "topic": "schutz",
+    "level": "Transfer",
+    "operator": "Einordnen (II)",
+    "prompt": "Ein Ehrenamtlicher beobachtet einen Übergriff durch einen Mitarbeiter. Ist das derselbe Ablauf wie bei familiärer Gefährdung?",
+    "answer": "Nein: sofort Schutz sichern und gemäß institutionellem Interventionsplan zuständige Leitung/Träger bzw. unabhängigen Beschwerdeweg informieren. Der Plan unterscheidet Gewalt durch Mitarbeitende, unter Gleichaltrigen und familiär-soziale Gefährdung. Je nach Situation zuständige externe Fachstellen, Jugendamt oder Aufsicht einschalten; § 8a-Fragen können zusätzlich relevant werden.",
+    "criteria": "Kontexte unterscheiden; Schutz; Zuständigkeit; keine eigene Ermittlung.",
+    "sources": [
+      "pjw-schutzkonzepte"
+    ]
+  },
+  {
+    "id": "q35",
+    "topic": "pruefung",
+    "level": "Wissen",
+    "operator": "Nennen (I)",
+    "prompt": "Nenne die fünf Phasen des sozialpädagogischen Handlungszyklus Hamburg.",
+    "answer": "Wahrnehmen/Erleben; Verstehen und Analysieren; Entscheiden und Planen; Umsetzen/Interagieren; Reflektieren und Evaluieren. Schriftliche PT2-Aufgaben operationalisieren insbesondere Analyse und Planung; Umsetzung kann antizipiert werden.",
+    "criteria": "Fünf Phasen in Reihenfolge; schriftliche Leistung nicht mit realer Umsetzung verwechseln.",
+    "sources": [
+      "pt2-basiskompetenzen",
+      "operatorenliste"
+    ]
+  },
+  {
+    "id": "q36",
+    "topic": "pruefung",
+    "level": "Wissen",
+    "operator": "Nennen (I)",
+    "prompt": "Nenne die fünf Perspektivebenen nach Fröhlich-Gildhoff in den PT2-Basiskompetenzen.",
+    "answer": "Kind bzw. Jugendlicher, Fachkraft, Gruppe, Familie, Institution. Die Perspektivübernahme erschließt unterschiedliche Sichtweisen; nicht belegte Annahmen ausdrücklich kennzeichnen.",
+    "criteria": "Alle fünf Ebenen; Perspektive nicht als Tatsache behaupten.",
+    "sources": [
+      "pt2-basiskompetenzen"
+    ]
+  },
+  {
+    "id": "q37",
+    "topic": "pruefung",
+    "level": "Transfer",
+    "operator": "Arbeitshypothese entwickeln (III)",
+    "prompt": "Was unterscheidet eine pädagogische Arbeitshypothese von einer Diagnose? Formuliere die Struktur.",
+    "answer": "Aus Beobachtungen eine fachwissenschaftlich begründete, vorläufige Vermutung über Zusammenhänge entwickeln und mit dem Handlungsbedarf verbinden. Alternative Erklärungen offenhalten; durch Gespräche und weitere Beobachtungen überprüfen. Keine Zuschreibung oder endgültige Diagnose.",
+    "criteria": "Fallbeleg + Theorie + mögliche Erklärung + Handlungsbedarf + Überprüfbarkeit.",
+    "sources": [
+      "operatorenliste",
+      "pt2-basiskompetenzen"
+    ]
+  },
+  {
+    "id": "q38",
+    "topic": "pruefung",
+    "level": "Transfer",
+    "operator": "Ziele ableiten (II)",
+    "prompt": "Welche Beziehung muss zwischen Arbeitshypothese, Ziel, Maßnahme und Evaluation bestehen?",
+    "answer": "Aus der begründeten Vermutung folgt ein bedarfsbezogenes Ziel. Die Maßnahme muss fachlich geeignet sein, dieses Ziel wahrscheinlicher zu machen. Beobachtbare Kriterien beschreiben, woran Zielannäherung erkennbar wäre. Bei neuen Erkenntnissen Hypothese und Planung revidieren.",
+    "criteria": "Durchgängiger Zusammenhang statt Maßnahmenliste; mögliche Wirkung statt Garantie.",
+    "sources": [
+      "operatorenliste",
+      "pt2-basiskompetenzen",
+      "sturzenhecker-konzepte"
+    ]
+  }
+];
+export const cases = [
+  {
+    "id": "case-jana",
+    "title": "Jana – Vertrauen, Kontrolle und Schutz",
+    "story": "Jana (15) kommt seit Wochen häufiger ins Jugendhaus und bleibt bis zum Ende. Sie sagt, ihr Stiefvater kontrolliere ihr Handy und schreie sie an. Heute erzählt sie, dass sie bei einer Auseinandersetzung am Arm gepackt wurde. Sie möchte nicht, dass die Fachkraft mit ihrer Mutter spricht. Zwei Freundinnen unterstützen sie. Das Team hat keinen einheitlichen Ablauf für vertrauliche Gespräche.",
+    "tasks": [
+      [
+        "Perspektiven übernehmen und beschreiben (I–II)",
+        "Beschreibe die Ausgangslage aus Janas und der Fachkraftperspektive; ergänze die drei übrigen Ebenen.",
+        "Jana könnte Sicherheit, Einfluss und Vertraulichkeit suchen; Fachkraft steht zwischen Vertrauensbeziehung und Schutzauftrag. Gruppe: Freundinnen als Ressource. Familie: Berichte zu Kontrolle und Gewalt, Sicht der Sorgeberechtigten unbekannt. Institution: fehlender gemeinsamer Ablauf.",
+        "Alle fünf Ebenen; Wahrnehmung und Vermutung trennen."
+      ],
+      [
+        "Fachwissenschaftlich einordnen / Analysieren (I–III)",
+        "Ordne die Beobachtungen mit Borg-Laufs und dem Schutzauftrag ein. Welche Informationen fehlen?",
+        "Mögliche Verletzung von Orientierung/Kontrolle, Bindung und Selbstwert; Freundinnen/Jugendhaus als Ressourcen. Berichte über grobes Anpacken und Angst können gewichtige Anhaltspunkte sein. Aktuelle Gefahr, Häufigkeit, mögliche Schädigung und Schutzfähigkeit der Sorgeberechtigten klären; keine abschließende Diagnose.",
+        "Bedürfnisse mit konkreten Belegen; Verdacht statt Feststellung; aktuelle Gefahr."
+      ],
+      [
+        "Arbeitshypothese entwickeln / Begründen (III)",
+        "Formuliere eine fachlich begründete Arbeitshypothese.",
+        "Janas häufige Besuche könnten der Suche nach einem verlässlichen, kontrollierbaren Schutzraum dienen. Transparente Beteiligung und eine zuverlässige Bezugsperson könnten Vertrauen und Handlungsfähigkeit stärken. Schutzbedarf parallel fachlich einschätzen.",
+        "Beleg, Theorie, Vermutung, Handlungsbedarf."
+      ],
+      [
+        "Ziele ableiten / Planen / Methodisches Vorgehen begründen (II–III)",
+        "Leite ein Ziel ab und plane das Vorgehen einschließlich Schutzverfahren und Konzeptentwicklung.",
+        "Jana erlebt verlässliche Unterstützung und möglichst viel Einfluss auf sichere nächste Schritte. Ruhig zuhören, Schutzgrenzen transparent erklären, aktuelle Sicherheit klären, dokumentieren und bei gewichtigen Anhaltspunkten mit IseF einschätzen. Eltern nur bei nicht gefährdetem Schutz einbeziehen; bei akuter oder nicht anders abwendbarer Gefahr Jugendamt. Team entwickelt mit Jugendlichen verständliche Gesprächs- und Beschwerdewege.",
+        "Ziel, Ablauf, Schutzvorbehalt, IseF, Jugendamt, institutioneller Bezug."
+      ],
+      [
+        "Antizipieren und beschreiben (I–II)",
+        "Woran wäre eine hilfreiche Umsetzung erkennbar?",
+        "Jana kennt und versteht nächste Schritte und Ansprechpersonen; sie kann Wünsche äußern und erhält tatsächlich sicheren Zugang zu Hilfe. Das Team kennt Zuständigkeiten und dokumentiert nachvollziehbar. Einschätzung anhand neuer Informationen aktualisieren; fortgesetzte Beziehung anbieten.",
+        "Beobachtbare Indikatoren; Sicherheit nicht mit bloßer Zufriedenheit gleichsetzen."
+      ]
+    ]
+  },
+  {
+    "id": "case-emir",
+    "title": "Emir – Konflikt, Suchtprävention und Einrichtungskonzept",
+    "story": "Emir (16) kommt regelmäßig zum offenen Treff. Vor anderen Jugendlichen wird er wegen seiner Schulleistungen verspottet. Als eine Fachkraft ihn wegen mitgebrachter alkoholischer Getränke anspricht, wird er laut und stößt einen Stuhl um. Später sagt er, zu Hause interessiere sich niemand für ihn. Das Team diskutiert ein dauerhaftes Hausverbot für Jugendliche, die Alkohol mitbringen; andere schlagen ein verpflichtendes Präventionsprogramm vor.",
+    "tasks": [
+      [
+        "Perspektiven übernehmen und beschreiben (I–II)",
+        "Stelle die fünf Perspektiven dar.",
+        "Emir könnte Anerkennung und Einfluss suchen; Fachkraft muss Grenzen und Beziehung sichern. Gruppe: Schutz vor aggressivem Verhalten und Mobbing. Familie: Emirs Aussage als Hinweis, keine gesicherte Vernachlässigung. Institution: widersprüchliche Regelvorstellungen und Präventionsauftrag.",
+        "Alle fünf; keine erfundenen Fakten."
+      ],
+      [
+        "Analysieren / Erörtern (II–III)",
+        "Analysiere das Verhalten und erörtere Hausverbot versus beziehungsorientierte Grenzsetzung.",
+        "Beschämung kann Selbstwertschutz und Aggression begünstigen; Alkohol kann unterschiedliche Funktionen haben, ohne dass Abhängigkeit feststeht. Schutz anderer und klare Regeln sind notwendig. Dauerhafter Ausschluss kann Beziehung und Zugang zu Hilfen verlieren lassen. Akut unterbrechen, angemessene zeitlich überprüfbare Konsequenzen und Wiedereinstieg vereinbaren; freiwillige Angebote statt pauschalen Zwangs.",
+        "Borg-Laufs; Containment; Schutz der Gruppe; Freiwilligkeit; abwägendes Urteil."
+      ],
+      [
+        "Arbeitshypothese entwickeln (III)",
+        "Entwickle eine Arbeitshypothese, die den pädagogischen Handlungsbedarf begründet.",
+        "Emirs Reaktion könnte dem Selbstwertschutz nach wiederholter Beschämung und gefühltem Kontrollverlust dienen. Ein verlässlicher, klar begrenzender Kontakt und selbst gewählte Erfolgserlebnisse könnten Konfliktalternativen eröffnen. Familiäre Belastungen klären, nicht voraussetzen.",
+        "Theoriebezug, vorläufiger Charakter, Handlungsperspektive."
+      ],
+      [
+        "Ziele ableiten / Planen / Methodisches Vorgehen begründen (II–III)",
+        "Entwirf eine partizipative Präventionsmaßnahme mit Wirkungs- und Handlungsziel.",
+        "Wirkungsziel: Emir und andere erleben sichere Zugehörigkeit und können Konflikte ohne Gewalt bearbeiten. Handlungsziel: Team vereinbart mit Jugendlichen transparente Regeln, abgestufte Reaktionen und freiwillige Gesprächs-/Suchtberatungsangebote. Nach akutem Schutz Gespräch, Wiedereinstieg und gegebenenfalls spezialisierte Hilfe; bei gewichtigen Anhaltspunkten § 8a beachten.",
+        "Zwei Zielarten; Rollen und Ressourcen; Beteiligung; keine pauschale Diagnose."
+      ],
+      [
+        "Antizipieren und beschreiben (I–II)",
+        "Beschreibe mögliche Indikatoren für die Wirkung.",
+        "Jugendliche verstehen Regeln, äußern Kritik und kennen Hilfewege; Konflikte werden früher angesprochen und sicherer gelöst; Emir kann zurückkehren, wenn Schutzbedingungen erfüllt sind. Auswertung mit Jugendlichen und Team; keine Garantie durch Teilnahmezahlen.",
+        "Konkrete Hinweise auf Wirkung und Revisionsmöglichkeit."
+      ]
+    ]
+  }
+];

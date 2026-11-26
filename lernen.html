@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aktives Klausurtraining für PT2: Fachwissen abrufen, Transfer üben und komplexe Fälle bearbeiten.">
+  <title>Lernmodus · Beziehungsgestaltung in der OKJA</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="lernen.css">
+  <script type="module" src="lernen.mjs"></script>
+</head>
+<body class="knowledge-ui">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="topbar"><div class="container topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">B</span><span><strong>Beziehungsgestaltung</strong><small>in der offenen Kinder- und Jugendarbeit</small></span></a>
+    <nav class="topnav" aria-label="Hauptnavigation">
+      <a href="index.html">Themen</a><a href="analyse.html">Wissen vertiefen</a><a href="mindmap.html">Megamindmap</a><a href="fallwerkstatt.html">Fallwerkstatt</a><a href="lernen.html" aria-current="page">Lernmodus</a>
+    </nav>
+  </div></header>
+  <main id="inhalt" class="container learning">
+    <section class="learning-intro">
+      <p class="eyebrow">Prüfung Sommer 2027 · PT2</p>
+      <h1>Wissen abrufen.<br><span class="accent-text">Handeln begründen.</span></h1>
+      <p>Erst selbst antworten, dann vergleichen. Unsichere Aufgaben kommen häufiger wieder. Im Klausurtraining bearbeitest du neue Fälle entlang der prüfungsspezifischen Operatoren.</p>
+    </section>
+    <noscript><p>Für die interaktiven Übungen ist JavaScript erforderlich. Die <a href="analyse.html">Fachtexte</a> sind weiterhin verfügbar.</p></noscript>
+    <section class="learning-panel" aria-label="Lernfortschritt">
+      <div class="learning-stats" id="stats" aria-live="polite"></div>
+      <p class="learning-note" id="storage-note">Fortschritt und Entwürfe bleiben in diesem Browser. Freitext wird nicht automatisch bewertet.</p>
+    </section>
+    <div class="learning-controls" role="group" aria-label="Lernmodus auswählen">
+      <button type="button" class="mode-btn" data-mode="review" aria-pressed="true">Fällige Wiederholungen</button>
+      <button type="button" class="mode-btn" data-mode="all" aria-pressed="false">Themen trainieren</button>
+      <button type="button" class="mode-btn" data-mode="exam" aria-pressed="false">Klausurfälle</button>
+    </div>
+    <section class="learning-panel" id="practice-panel" aria-label="Wissens- und Transfertraining">
+      <div class="learning-filters">
+        <label>Thema<select id="topic"><option value="all">Alle Themen</option></select></label>
+        <label>Aufgabentyp<select id="level"><option value="all">Wissen und Transfer</option><option>Wissen</option><option>Transfer</option></select></label>
+      </div>
+      <div id="practice" aria-live="polite"></div>
+    </section>
+    <section class="learning-panel" id="exam-panel" aria-label="Klausurtraining" hidden>
+      <label>Übungsfall<select id="case-select"></select></label>
+      <div id="exam"></div>
+    </section>
+    <section class="learning-panel learning-guide">
+      <h2>So nutzt du die Rückmeldung</h2>
+      <p><strong>Noch unsicher:</strong> Wesentliche Kriterien fehlen. Die Aufgabe bleibt heute fällig. <strong>Teilweise:</strong> Du erkennst den Zusammenhang, musst aber noch präzisieren; Wiederholung morgen. <strong>Sicher:</strong> Du kannst selbstständig fachlich und fallbezogen begründen; die Wiederholungsabstände wachsen.</p>
+      <p>Die Musterantworten sind Lernhilfen, keine amtlichen Erwartungshorizonte. Alternative, fachlich begründete Lösungen können richtig sein. Bei Klausurfällen werden Antworten erst nach eigener Bearbeitung mit Kriterien verglichen.</p>
+      <p><a href="analyse.html#pruefung">Handlungszyklus und Prüfungsstruktur</a> · <a href="analyse.html#quellen">Quellenverzeichnis</a> · <a href="fallwerkstatt.html">Fall Mika vertiefen</a></p>
+      <button type="button" id="reset" class="learning-secondary">Lernfortschritt zurücksetzen</button>
+    </section>
+  </main>
+</body>
+</html>

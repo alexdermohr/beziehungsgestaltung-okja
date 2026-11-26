@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { runInNewContext } from "node:vm";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const pages = ["index.html", "analyse.html", "fallwerkstatt.html", "mindmap.html"];
+const pages = ["index.html", "analyse.html", "fallwerkstatt.html", "mindmap.html", "lernen.html"];
 const sources = JSON.parse(readFileSync(resolve(root, "data/sources.json"), "utf8"));
 const manifest = readFileSync(resolve(root, "quellen/manifest.csv"), "utf8");
 const report = [];

@@ -26,6 +26,8 @@ jobs:
           node --check scripts/check-site.mjs
       - name: Inhalte, Links und Readerquellen prüfen
         run: node scripts/check-site.mjs
+      - name: Lernmodus und Wiederholungslogik prüfen
+        run: node scripts/check-learning.mjs
       - name: Generierte Quellenverzeichnisse abgleichen
         run: |
           node scripts/render-source-docs.mjs

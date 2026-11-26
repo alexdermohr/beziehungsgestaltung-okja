@@ -1,0 +1,29 @@
+.learning{max-width:980px;padding-bottom:4rem}
+.learning-intro{padding:clamp(2rem,5vw,4rem) 0 1.5rem}
+.learning-intro h1{font-size:clamp(2rem,5.5vw,3.8rem);line-height:1.12;margin:.5rem 0 1rem}
+.learning-intro p{max-width:72ch}
+.learning-panel{border:1px solid #aeb8bf55;border-radius:16px;padding:clamp(1rem,3vw,2rem);margin:1rem 0;background:var(--surface,#fff);color:var(--ink,#24313a)}
+.learning-panel[hidden],.learning [hidden]{display:none!important}
+.learning-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.learning-stats strong{display:block;font-size:clamp(1.3rem,4vw,2rem)}
+.learning-stats span,.learning-note,.learning-meta{font-size:.9rem;opacity:.8}
+.learning-controls,.learning-actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin:1.2rem 0}
+.learning button,.learning select,.learning textarea{font:inherit}
+.learning button{cursor:pointer;min-height:44px;border:1px solid #aeb8bf;border-radius:9px;padding:.65rem 1rem;background:#fff;color:#24313a;font-weight:600}
+.learning button[aria-pressed=true],.learning button.learning-primary{background:#17665f;color:#fff;border-color:#17665f}
+.learning button:disabled{opacity:.5;cursor:default}
+.learning :focus-visible{outline:3px solid #198b80;outline-offset:3px}
+.learning-filters{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+.learning label{display:block;font-weight:600}
+.learning select,.learning textarea{display:block;width:100%;margin-top:.4rem;padding:.7rem;border:1px solid #aeb8bf;border-radius:8px;background:#fff;color:#24313a}
+.learning textarea{min-height:8rem;resize:vertical;font-weight:400}
+.learning h2{font-size:clamp(1.2rem,3vw,1.65rem);margin:1rem 0 .65rem}
+.learning h3{font-size:1.1rem;margin:1rem 0 .5rem}
+.learning-answer{background:#e8f4ef;border-left:4px solid #17665f;border-radius:8px;padding:1rem 1.2rem;margin-top:1rem;color:#24313a}
+.learning-answer p{margin:.5rem 0}
+.learning-source{font-size:.86rem;line-height:1.7}
+.learning-guide p{max-width:85ch}
+.learning-case{padding:1rem;border-radius:10px;background:#f0f3f5;color:#24313a}
+.learning-task{padding:1rem 0;border-top:1px solid #aeb8bf55}
+.learning-status{font-size:.9rem;min-height:1.4em}
+@media(max-width:580px){.learning-filters{grid-template-columns:1fr}.learning-stats{gap:.5rem}.learning-controls .mode-btn{flex:1 1 100%}.learning-actions button{flex:1 1 auto}}
