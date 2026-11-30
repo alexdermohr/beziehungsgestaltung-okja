@@ -484,6 +484,295 @@ export const questions = [
       "sturzenhecker-konzepte"
     ]
   }
+,
+{
+    "id": "kb01",
+    "topic": "beduerfnisse",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Erkläre Inkonsistenz und eine mögliche Rückkopplung mit Umweltreaktionen.",
+    "answer": "Inkonsistenz ist mangelnde Vereinbarkeit psychischer Prozesse; Inkongruenz kann als Diskrepanz zwischen angestrebter Bedürfnisbefriedigung und Erleben auftreten. Ablehnung kann Spannung, Bewältigungsversuche und erneute Ablehnung begünstigen. Das ist eine Hypothese, keine zwangsläufige Kette.",
+    "criteria": "Begriff, Beispiel, Rückkopplung, Gegenhypothese.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-inkonsistenz"
+  },
+  {
+    "id": "kb02",
+    "topic": "beduerfnisse",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Unterscheide unmittelbaren Lustgewinn und Bedürfnisaufschub.",
+    "answer": "Kurzfristige Entlastung und längerfristige Ziele können kollidieren. Selbst gewählte, attraktive Zwischenschritte unterstützen Aufschub, ohne Bedürfnisse zu entwerten.",
+    "criteria": "Beide Funktionen; kein erzwungener Verzicht.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-inkonsistenz"
+  },
+  {
+    "id": "kb03",
+    "topic": "beduerfnisse",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Erkläre Salutogenese und die drei Dimensionen des Kohärenzgefühls.",
+    "answer": "Antonovsky fragt nach Gesunderhaltung auf einem Kontinuum. Verstehbarkeit: Situation einordnen; Handhabbarkeit: Ressourcen nutzen; Sinnhaftigkeit: Anforderungen als bedeutsam erleben.",
+    "criteria": "Kontinuum, drei Begriffe, Widerstandsressourcen.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-salutogenese"
+  },
+  {
+    "id": "kb04",
+    "topic": "beduerfnisse",
+    "level": "Transfer",
+    "operator": "Anwenden",
+    "prompt": "Übertrage das Kohärenzgefühl auf Mika, ohne Schutz zu ersetzen.",
+    "answer": "Schritte verständlich erklären, sichere Hilfe und Wahlmöglichkeiten erschließen, seine eigenen Anliegen aufgreifen. Das kann Kohärenz fördern, beseitigt aber Gewalt nicht automatisch.",
+    "criteria": "Alle drei Dimensionen; Schutz separat prüfen.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-salutogenese"
+  },
+  {
+    "id": "kb05",
+    "topic": "okja",
+    "level": "Transfer",
+    "operator": "Analysieren",
+    "prompt": "Wie analysierst du Entwicklungsumgebungen systemisch?",
+    "answer": "Familie, Schule/Beruf, Peers, Internet und Freizeit auf Bedürfnisbefriedigung, Ressourcen, Belastungen und Wechselwirkungen prüfen. Jugendliche nach ihrer Sicht fragen; positive Bedingungen stärken.",
+    "criteria": "Mehrere Umwelten, Rückkopplung, Ressourcen, keine Monokausalität.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-system"
+  },
+  {
+    "id": "kb06",
+    "topic": "beziehung",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Was meint Schröder mit personaler Grenze, Offenheit und Halt?",
+    "answer": "Eigene/fremde Gefühle und Bedürfnisse sowie Rolle unterscheiden. Offenheit ermöglicht freiwillige, adressaten- und ergebnisoffene Entwicklung; Halt gibt verlässliche Räume, Personen und Schutz. Beides situativ verbinden.",
+    "criteria": "Personale Grenze; diffuse/spezifische Anteile; Offenheit ≠ Beliebigkeit.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-schroeder"
+  },
+  {
+    "id": "kb07",
+    "topic": "beziehung",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Nenne die vier Schritte des Containments und erkläre Überabgrenzung und Überannäherung.",
+    "answer": "Wahrnehmen, halten, verarbeiten, verstehbar zurückgeben. Zu klein: wenig Raum für Gefühle; zu groß: Überforderung, Struktur- und Grenzverlust. Eigene Kapazität und Teamressourcen beachten.",
+    "criteria": "Vier Schritte, beide Risiken, keine starre Idealgröße.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-containment"
+  },
+  {
+    "id": "kb08",
+    "topic": "beziehung",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Unterscheide Übertragung, Gegenübertragung und Verstrickung.",
+    "answer": "Frühere Beziehungsmuster können unbewusst auf neue Personen übertragen werden; Gegenübertragung bezeichnet emotionale Reaktionen darauf einschließlich eigener Erfahrungen. Unreflektierte Rollenübernahme kann Verstrickung erzeugen.",
+    "criteria": "Begriffe unterscheiden; Arbeitshypothese, nicht Diagnose.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-uebertragung"
+  },
+  {
+    "id": "kb09",
+    "topic": "beziehung",
+    "level": "Transfer",
+    "operator": "Entwickeln",
+    "prompt": "Du fühlst dich nach einer Beleidigung persönlich gekränkt. Wie bearbeitest du die Situation professionell?",
+    "answer": "Pause/Hilfe organisieren, Schutz und Grenze sichern, eigene Reaktion und Auslöser prüfen, im Arbeitsbündnis Rollen klären, Praxisreflexion und bei Bedarf Supervision nutzen.",
+    "criteria": "Eigene Verantwortung, keine Gegenaggression, Team und Beziehung.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-reflexion"
+  },
+  {
+    "id": "kb10",
+    "topic": "beziehung",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Erkläre Klientifizierung und Expertokratie nach Simon.",
+    "answer": "Klientifizierung reduziert Menschen durch Hilflosigkeitszuschreibungen auf die Klientenrolle. Expertokratie verdrängt ihre Deutungs- und Entscheidungsmöglichkeiten durch Expertenmacht. Ressourcen, Transparenz und echte Beteiligung begrenzen dies.",
+    "criteria": "Beide Begriffe; Macht auf personaler und struktureller Ebene.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-simon"
+  },
+  {
+    "id": "kb11",
+    "topic": "beziehung",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Vergleiche Schröder und Simon hinsichtlich Beziehungsarbeit.",
+    "answer": "Schröder: personale Grenze, Offenheit/Halt, Containment und Verstrickungsreflexion. Simon: wiederholte Begegnung, soziale Orte, konstruktive Reibung und Macht/Ohnmacht. Beide verbinden Nähe, Verantwortung und Reflexion.",
+    "criteria": "Gemeinsamkeiten und unterschiedliche Schwerpunkte.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-simon"
+  },
+  {
+    "id": "kb12",
+    "topic": "kommunikation",
+    "level": "Transfer",
+    "operator": "Entwickeln",
+    "prompt": "Eine Jugendliche möchte nicht sprechen. Entwickle drei niedrigschwellige Gesprächsoptionen.",
+    "answer": "Ein gemeinsames Spiel als freiwilligen Gesprächsanlass anbieten, Schreiben/kurze Antworten oder eine Skalenfrage vorschlagen, Pause und späteren Termin ermöglichen. Ein Nein respektieren; dringenden Schutz nicht verzögern.",
+    "criteria": "Drei konkrete Methoden; Freiwilligkeit und Schutzgrenze.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-gespraech"
+  },
+  {
+    "id": "kb13",
+    "topic": "konzept",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Ordne Leitbild, Grundkonzept, Konzeption und Wirksamkeitsdialog ein.",
+    "answer": "Leitbild: Werte und Selbstverständnis. Grundkonzept: fachliche Ausrichtung. Konzeption: konkrete Umsetzung im Alltag. Wirksamkeitsdialog: mit Finanziers Qualität und Wirkung legitimieren, prüfen und weiterentwickeln.",
+    "criteria": "Drei Ebenen; Begriffe nicht als universell feststehend behandeln.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-ebenen"
+  },
+  {
+    "id": "kb14",
+    "topic": "konzept",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Was bedeutet RZPR und wie unterscheidest du Handlungs- von Wirkungsindikatoren?",
+    "answer": "Recht, Ziele, Partizipation, Reflexion. Ein Handlungsindikator prüft z. B. ob eine Jugendrunde stattfand; ein Wirkungsindikator prüft ob Jugendliche Einfluss erfahren oder Hilfswege kennen. Bedarfe und Perspektiven einbeziehen.",
+    "criteria": "Vier Standards, zwei unterschiedliche Indikatoren.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-bedarf"
+  },
+  {
+    "id": "kb15",
+    "topic": "schutz",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Welche Ergänzungen des Rechtsrahmens sind neben §§ 8, 8a, 8b, 11 SGB VIII wichtig?",
+    "answer": "§ 1: Entwicklungsförderung und Selbstbestimmung, Eigenverantwortung und Gemeinschaftsfähigkeit. § 9 Nr. 3: unterschiedliche geschlechtsbezogene Lebenslagen, Gleichberechtigung und Benachteiligungsabbau. Art. 12 UN-KRK: freie Äußerung und alters-/reifeangemessene Berücksichtigung der Meinung.",
+    "criteria": "Drei Rechtsgrundlagen korrekt; § 9 Nr. 3 nicht Absatz 3.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-recht"
+  },
+  {
+    "id": "kb16",
+    "topic": "praevention",
+    "level": "Transfer",
+    "operator": "Entwickeln",
+    "prompt": "Entwickle ein partizipatives Schutzkonzept.",
+    "answer": "Jugendliche und alle Mitarbeitenden beteiligen, Rechte verständlich machen, Risiko- und Beschwerdewege, Vertrauenspersonen, Grenzregeln, interne/externe Zuständigkeiten und Interventionsplan festlegen. Verfahren erproben und Wirkung prüfen.",
+    "criteria": "Beteiligung als Recht; Verantwortlichkeit bei Einrichtung; Beschwerde gegen Mitarbeitende möglich.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-partizipatives-schutzkonzept"
+  },
+  {
+    "id": "kb17",
+    "topic": "schutz",
+    "level": "Wissen",
+    "operator": "Nennen",
+    "prompt": "Nenne die sechs Spannungsfelder des Schutzauftrags laut Klausurblatt.",
+    "answer": "Offenheit/Freiwilligkeit–Schutzverantwortung; Vertrauen–Informationsweitergabe; Partizipation–Schutzentscheidung; Prävention–Intervention; Lebensweltorientierung–Gefährdungswahrnehmung; professionelle Einschätzung–Unsicherheit.",
+    "criteria": "Alle sechs; kein Ersatz durch allgemeine Nähe/Distanz-Polarität.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-spannungen"
+  },
+  {
+    "id": "kb18",
+    "topic": "schutz",
+    "level": "Transfer",
+    "operator": "Begründen",
+    "prompt": "Wie handelst du bei professioneller Unsicherheit und gewichtigen Anhaltspunkten?",
+    "answer": "Beobachtungen/Aussagen/Deutungen trennen, aktuelle Sicherheit klären, Trägerverfahren und IseF beratend einbeziehen, Perspektiven soweit schutzverträglich beteiligen und geeignete Hilfen prüfen; Jugendamt informieren wenn anders nicht abwendbar. Bei akuter Gefahr nicht warten.",
+    "criteria": "Unsicherheit ist kein Grund für Untätigkeit; IseF ist keine Entscheidungsinstanz.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-spannungen"
+  },
+  {
+    "id": "kb19",
+    "topic": "okja",
+    "level": "Wissen",
+    "operator": "Nennen",
+    "prompt": "Nenne vier Settings der OKJA und je eine präventive Möglichkeit.",
+    "answer": "Offener Treff: verlässliche Ansprechpersonen; themenbezogene Projektarbeit: Konflikt- oder Medienworkshop; mobile/aufsuchende Arbeit: Kontakt und Hilfsvermittlung im Sozialraum; Events: Awareness und gemeinsam vereinbarter Schutzrahmen.",
+    "criteria": "Alle vier Settings und je ein passendes Beispiel.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-settings"
+  },
+  {
+    "id": "kb20",
+    "topic": "pruefung",
+    "level": "Transfer",
+    "operator": "Entwickeln",
+    "prompt": "Entwickle zwei Angebote für Jugendliche, die sich nach Ausgrenzung zurückziehen.",
+    "answer": "A: freiwillige offene Beratung mit Wahlmöglichkeiten, Wirkungsziel Zugang zu Hilfe, Handlungsziel regelmäßige Sprechzeit. B: selbstgestaltetes Projekt, Wirkungsziel Zugehörigkeit/Selbstwert, Handlungsziel Projektressourcen und Begleitung. Je Bedarf, Setting, Ablauf, Beteiligung, Theorie, Indikator, Konzept und Schutzgrenze konkretisieren.",
+    "criteria": "Zwei verschiedene Schwerpunkte; vollständiges Raster, keine garantierte Wirkung.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-angebot"
+  },
+  {
+    "id": "kb21",
+    "topic": "pruefung",
+    "level": "Transfer",
+    "operator": "Antizipieren",
+    "prompt": "Antizipiere eine Wirkung und eine Nebenwirkung eines Jugendrats.",
+    "answer": "Echte Entscheidungsmacht kann Selbstwirksamkeit stärken. Dominanz einzelner kann andere ausschließen. Verschiedene Formate und transparente Rückmeldung ermöglichen; prüfen, wer tatsächlich Einfluss hat. Institutionell Ressourcen und Zuständigkeit sichern.",
+    "criteria": "Wirkung, Mechanismus, Risiko, Gegenmaßnahme, Indikator.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-antizipation"
+  },
+  {
+    "id": "kb22",
+    "topic": "pruefung",
+    "level": "Wissen",
+    "operator": "Erläutern",
+    "prompt": "Unterscheide die Operatoren Ableiten und Antizipieren.",
+    "answer": "Ableiten: begründete Konsequenz aus Analyse entwickeln. Antizipieren: mögliche positive/negative Folgen und Umgang damit vorausschauend darstellen. Beides mit Fallbeleg und Fachbegründung.",
+    "criteria": "Operatoren klar trennen; konkrete Anwendung.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-operatoren"
+  },
+  {
+    "id": "kb23",
+    "topic": "schutz",
+    "level": "Transfer",
+    "operator": "Beurteilen",
+    "prompt": "Warum ist transparentes Schutzhandeln nicht automatisch beziehungserhaltend?",
+    "answer": "Auch ein notwendiger, rechtmäßiger Eingriff kann als erneute Ohnmacht erlebt werden. Beteiligung schon bei Einschätzung und Alternativen, begrenzte Information, erforderlichen Schutz verantworten und Kontakt weiter anbieten. Schutzwirkung und Folgen prüfen.",
+    "criteria": "Recht, fachliche Eignung, subjektives Erleben; keine falsche Geheimhaltungszusage.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf6-kritik"
+  },
+  {
+    "id": "kb24",
+    "topic": "beduerfnisse",
+    "level": "Transfer",
+    "operator": "Ableiten",
+    "prompt": "Wie unterstützt du Entwicklungsaufgaben bei Verweigerung, ohne Defizite zu unterstellen?",
+    "answer": "Identität, Autonomie, Peers, Zukunft, Regulation und Verantwortung situationsbezogen betrachten. Ressourcen und Belastung prüfen, Interessen und Grenzen achten, kleine selbst gewählte Schritte anbieten und Hypothese im Dialog prüfen.",
+    "criteria": "Keine pauschal unerfüllten Entwicklungsaufgaben; konkrete Unterstützung.",
+    "sources": [],
+    "basis": "Klausurblatt LF2/LF6",
+    "anchor": "lf2-entwicklung"
+  }
 ];
 export const cases = [
   {
@@ -560,4 +849,42 @@ export const cases = [
       ]
     ]
   }
+,
+{
+  "id": "kb-settings",
+  "title": "LF2/LF6: zwei Angebote und ihre Folgen",
+  "story": "Fiktiver Übungsfall: Sam (16) kommt häufig in den offenen Treff, bleibt meist allein und hat nach einem Streit ein Gruppenprojekt verlassen. Sam sagt, in der Schule oft ausgelacht zu werden, möchte aber keine Beratung. Andere Jugendliche wünschen ein Medienprojekt. Das Team plant einen Jugendrat und stellt fest, dass einige Jugendliche die Beschwerdewege nicht kennen. Es gibt keine konkreten Hinweise auf eine akute Kindeswohlgefährdung.",
+  "tasks": [
+    [
+      "Analysieren",
+      "Untersuche die Situation aus fünf Perspektiven und formuliere zwei überprüfbare Arbeitshypothesen.",
+      "Jugendlicher: möglicher Selbstwertschutz oder Entlastung; Fachkraft: eigene Deutung; Gruppe: Zugehörigkeit; Familie: unbekannt; Institution: Zugang und Beschwerden. Alternative: Sam bevorzugt Einzelaktivitäten. Im Gespräch/Beobachtung prüfen, nicht diagnostizieren.",
+      "Fünf Ebenen; Fallbelege, zwei Hypothesen und Alternative."
+    ],
+    [
+      "Erläutern",
+      "Wende die Salutogenese und Simons Machtkritik auf die Situation an.",
+      "Verstehbarkeit durch transparente Abläufe, Handhabbarkeit durch zugängliche Ressourcen, Sinnhaftigkeit durch Sams Interessen. Keine Klientifizierung durch erzwungene Beratung; Sams Entscheidung respektieren.",
+      "Drei Dimensionen und Klientifizierung/Expertokratie."
+    ],
+    [
+      "Entwickeln",
+      "Entwickle zwei Angebote mit verschiedenen Settings und Zielsetzungen.",
+      "A: offene, freiwillige Ansprechzeit mit Wahl zwischen Gespräch und Schreiben; B: mitgestaltetes Medienprojekt mit realer Entscheidung über Aufgaben. Jeweils Bedarf, Wirkungsziel, Handlungsziel, Ablauf, Zuständigkeit, Beteiligung, Theorie und Indikatoren konkretisieren.",
+      "Zwei unterschiedliche Settings/Schwerpunkte; vollständiges Angebotsraster."
+    ],
+    [
+      "Ableiten",
+      "Leite Konsequenzen für Konzeption und partizipatives Schutzkonzept ab.",
+      "Beschwerdewege verständlich und unabhängig zugänglich machen, Jugendrat mit echten Entscheidungsrechten und Feedback, Zuständigkeiten und Schutzverfahren erproben; alle Mitarbeitenden und Jugendliche beteiligen. Bei konkreten gewichtigen Anhaltspunkten Trägerverfahren nutzen, keine Gefährdung erfinden.",
+      "Konzeptentwicklung, RZPR, Rechte, Schutzgrenze."
+    ],
+    [
+      "Antizipieren",
+      "Antizipiere individuelle und institutionelle Wirkungen und Risiken beider Angebote.",
+      "Beratung kann Zugang und Orientierung stärken, aber Druck erzeugen; Wahlmöglichkeiten und Rückmeldung prüfen. Projekt kann Zugehörigkeit und Selbstwert stärken, aber dominante Peers ausschließen; Rollen gemeinsam aushandeln. Institutionell Ressourcen, Zuständigkeiten und tatsächlichen Einfluss prüfen; auswerten und anpassen.",
+      "Wirkung, Mechanismus, Risiko, Gegenmaßnahme und Indikator; beide Ebenen."
+    ]
+  ]
+}
 ];

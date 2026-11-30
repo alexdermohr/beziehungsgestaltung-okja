@@ -25,7 +25,7 @@ function refreshStats(){
   }
 }
 function sourceLine(q){
-  const p=element("p",undefined,"learning-source");p.append("Vertiefen: ",link(topics[q.topic],"analyse.html#"+q.topic), " · Quellen: ");
+  const p=element("p",undefined,"learning-source");p.append("Vertiefen: ",link(topics[q.topic],"analyse.html#"+(q.anchor||q.topic)));if(q.basis){p.append(" · Grundlage: ",link(q.basis,"analyse.html#klausurblatt"));return p}p.append(" · Quellen: ");
   q.sources.forEach((s,i)=>{if(i)p.append(" · ");p.append(link(sourceNames[s]||s,"analyse.html#quelle-"+s))});return p;
 }
 function makeQueue(){

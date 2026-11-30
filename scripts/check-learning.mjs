@@ -9,7 +9,12 @@ assert.equal(new Set(questions.map(q=>q.id)).size,questions.length);
 assert.deepEqual([...new Set(questions.map(q=>q.topic))].sort(),allTopics.sort());
 assert.deepEqual([...new Set(questions.flatMap(q=>q.sources))].sort(),sources.map(s=>s.id).sort());
 for(const q of questions)for(const key of ["prompt","answer","criteria","operator"])assert.ok(q[key].trim());
-assert.ok(cases.length>=2);
+const supplement=questions.filter(q=>q.basis==="Klausurblatt LF2/LF6");
+assert.equal(supplement.length,24);
+const knowledge=readFileSync(new URL("analyse.html",root),"utf8");
+for(const q of supplement){assert.ok(knowledge.includes('id="'+q.anchor+'"'));assert.deepEqual(q.sources,[])}
+assert.ok(cases.some(c=>c.id==="kb-settings"));
+assert.ok(cases.length>=3);
 for(const c of cases){assert.equal(c.tasks.length,5);for(const task of c.tasks)assert.ok(task.every(x=>typeof x==="string"&&x.length>0))}
 for(const name of ["index.html","analyse.html","mindmap.html","fallwerkstatt.html"])assert.ok(readFileSync(new URL(name,root),"utf8").includes('href="lernen.html"'));
 const now=12345678,s=fresh(),q=questions[0];
