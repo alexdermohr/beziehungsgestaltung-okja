@@ -30,3 +30,5 @@ Ergänzende Unterrichtsgrundlage: bereitgestelltes zweiseitiges Klausurblatt, Au
 [Interaktiver Lernmodus](../lernen.html) · [Fallwerkstatt](../fallwerkstatt.html) · [Mindmap](../mindmap.html#lf2-lf6-vertiefung)
 
 Die kritische Reflexion der Podcastdebatten ist als eigene Einordnung gekennzeichnet. Die Unterrichts-Transferhilfen werden nicht als zusätzliche Reader-PDFs gezählt.
+
+Quellenabgleich: Die lokal vorhandene Leseprobe von Sturzenhecker/Deinet (ISBN 978-3-7799-0974-3) nennt 2007 und die drei Ebenen der Konzeptentwicklung. Simon (2024) referiert Michel-Schwarze (2007) zur Klientifizierung und Expertokratie; Schröder verweist bei Offenheit/Halt auf Böhnisch et al. (1998).

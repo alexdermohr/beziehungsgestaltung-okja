@@ -13,7 +13,7 @@
 .learning button[aria-pressed=true],.learning button.learning-primary{background:#17665f;color:#fff;border-color:#17665f}
 .learning button:disabled{opacity:.5;cursor:default}
 .learning :focus-visible{outline:3px solid #198b80;outline-offset:3px}
-.learning-filters{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+.learning-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:1.5rem}
 .learning label{display:block;font-weight:600}
 .learning select,.learning textarea{display:block;width:100%;margin-top:.4rem;padding:.7rem;border:1px solid #aeb8bf;border-radius:8px;background:#fff;color:#24313a}
 .learning textarea{min-height:8rem;resize:vertical;font-weight:400}
