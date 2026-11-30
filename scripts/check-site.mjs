@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { runInNewContext } from "node:vm";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const pages = ["index.html", "analyse.html", "fallwerkstatt.html", "mindmap.html"];
+const pages = ["index.html", "analyse.html", "fallwerkstatt.html", "mindmap.html", "lernen.html"];
 const sources = JSON.parse(readFileSync(resolve(root, "data/sources.json"), "utf8"));
 const manifest = readFileSync(resolve(root, "quellen/manifest.csv"), "utf8");
 const report = [];
@@ -259,3 +259,11 @@ assert(requestedSource, "Alter Quellen-Direktlink muss wieder eine konkrete Quel
 assert.equal(linkedSource.disclosure.open, true, "Bibliografie muss für alten Direktlink aufgeklappt werden");
 assert.equal(requestedSource.scrolled, true, "Alte Quellenkarte muss nach Laden sichtbar angesteuert werden");
 console.log("OK Alte URL-Anker, vollständige Quellenrendering-Ausgabe und spezifische Provenienz-Hinweise.");
+
+// Klausurblatt: 22 explizit zugeordnete Themen, stabile Lernanker.
+const worksheet=readFileSync(resolve(root,"docs/klausurblatt-abdeckung.md"),"utf8");
+const coverage=[...worksheet.matchAll(/^\| (\d+) \| .*?\| \[Vertiefen\]\(\.\.\/analyse\.html#([^)]*)\) \|$/gm)];
+assert.deepEqual(coverage.map(m=>Number(m[1])),Array.from({length:22},(_,i)=>i+1));
+for(const m of coverage)assert(ids(analysis).has(m[2]),"Fehlender Klausurblatt-Anker: "+m[2]);
+assert.ok(mindmap.includes('id="lf2-lf6-vertiefung"'));
+console.log("OK Klausurblatt: alle 22 Themenblöcke verlinkt");
