@@ -40,7 +40,7 @@ Die Originaldateien werden aus Rechte- und Freigabegründen nicht öffentlich in
 
 ## PT2 · Konzeptentwicklung, OKJA und Prävention
 
-8. **Konzeptentwicklung in der Kinder- und Jugendarbeit.** Sturzenhecker, Benedikt; Deinet, Ulrich (2017): Konzeptentwicklung in der Kinder- und Jugendarbeit. Beltz Juventa, S. 10–19.
+8. **Konzeptentwicklung in der Kinder- und Jugendarbeit.** Sturzenhecker, Benedikt; Deinet, Ulrich (2007): Konzeptentwicklung in der Kinder- und Jugendarbeit. Beltz Juventa, S. 10–19.
    - Board-Datei: `Sturzenhecker_Konzepte.pdf` — S. 10–19
    - Öffentlicher PDF-Status: Kein belastbarer frei zugänglicher PDF-Volltext des exakten Buchauszugs gefunden.
 

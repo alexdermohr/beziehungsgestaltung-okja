@@ -32,7 +32,8 @@ for (const page of pages) {
     const href = m[1];
     if (/^(?:https?:|mailto:|data:)/.test(href)) continue;
     assert(!/\.pdf(?:[#?]|$)/i.test(href), page + ": keine lokalen Reader-PDFs veröffentlichen: " + href);
-    const [path, fragment] = href.split("#");
+    const [pathWithQuery, fragment] = href.split("#");
+    const path = pathWithQuery.split("?")[0];
     const targetPath = path || page;
     const full = resolve(root, targetPath);
     assert(full.startsWith(root + "/"), page + ": unzulässiger relativer Pfad: " + href);
@@ -267,3 +268,7 @@ assert.deepEqual(coverage.map(m=>Number(m[1])),Array.from({length:22},(_,i)=>i+1
 for(const m of coverage)assert(ids(analysis).has(m[2]),"Fehlender Klausurblatt-Anker: "+m[2]);
 assert.ok(mindmap.includes('id="lf2-lf6-vertiefung"'));
 console.log("OK Klausurblatt: alle 22 Themenblöcke verlinkt");
+
+const checklist=analysis.match(/<details class="worksheet-checklist">[\s\S]*?<\/details>/)?.[0]||"";
+assert.deepEqual([...checklist.matchAll(/href="#([^"]+)"/g)].map(m=>m[1]),coverage.map(m=>m[2]));
+assert.ok(analysis.includes('href="lernen.html?basis=worksheet"'));

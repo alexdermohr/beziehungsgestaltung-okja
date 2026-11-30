@@ -11,6 +11,9 @@ assert.deepEqual([...new Set(questions.flatMap(q=>q.sources))].sort(),sources.ma
 for(const q of questions)for(const key of ["prompt","answer","criteria","operator"])assert.ok(q[key].trim());
 const supplement=questions.filter(q=>q.basis==="Klausurblatt LF2/LF6");
 assert.equal(supplement.length,24);
+assert.deepEqual(eligible(questions,fresh(),{basis:"worksheet",mode:"all"}).map(q=>q.id),supplement.map(q=>q.id));
+assert.equal(eligible(questions,fresh(),{basis:"reader",mode:"all"}).length,questions.length-supplement.length);
+assert.ok(eligible(questions,fresh(),{basis:"worksheet",topic:"beduerfnisse",mode:"all"}).every(q=>q.basis&&q.topic==="beduerfnisse"));
 const knowledge=readFileSync(new URL("analyse.html",root),"utf8");
 for(const q of supplement){assert.ok(knowledge.includes('id="'+q.anchor+'"'));assert.deepEqual(q.sources,[])}
 assert.ok(cases.some(c=>c.id==="kb-settings"));
@@ -42,8 +45,8 @@ class Node{
 }
 function descendants(n){return n.children.filter(c=>c instanceof Node).flatMap(c=>[c,...descendants(c)])}
 const html=readFileSync(new URL("lernen.html",root),"utf8");
-const ids=Object.fromEntries([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>[m[1],new Node(m[1]==="topic"||m[1]==="level"||m[1]==="case-select"?"select":"div")]));
-for(const id of ["topic","level"]) {const o=new Node("option");o.value="all";ids[id].append(o)}
+const ids=Object.fromEntries([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>[m[1],new Node(m[1]==="topic"||m[1]==="level"||m[1]==="basis"||m[1]==="case-select"?"select":"div")]));
+for(const id of ["topic","level","basis"]) {const o=new Node("option");o.value="all";ids[id].append(o)}
 const modes=["review","all","exam"].map(mode=>{const n=new Node("button");n.dataset.mode=mode;return n});
 globalThis.document={getElementById:id=>ids[id],createElement:t=>new Node(t),querySelectorAll:s=>s==="[data-mode]"?modes:[]};
 const mem=new Map();Object.defineProperty(globalThis,"localStorage",{configurable:true,value:{getItem:k=>mem.get(k)||null,setItem:(k,v)=>mem.set(k,v)}});globalThis.confirm=()=>true;
@@ -59,6 +62,8 @@ const feedback=descendants(ids.practice).find(n=>n.className==="learning-answer"
 find(ids.practice,"Musterantwort und Kriterien zeigen").fire("click");assert.equal(feedback.hidden,false);
 find(ids.practice,"Noch unsicher").fire("click");assert.equal(stored().ratings[q.id].rating,"again");assert.equal(stored().drafts[q.id],undefined);
 modes[1].fire("click");ids.topic.value="okja";ids.topic.fire("change");assert.ok(descendants(ids.practice).some(n=>n.className==="learning-meta"&&n.textContent.startsWith("OKJA ·")));
+ids.topic.value="all";ids.basis.value="worksheet";ids.basis.fire("change");assert.ok(descendants(ids.practice).some(n=>n.textContent===supplement[0].prompt));
+ids.basis.value="all";ids.basis.fire("change");
 modes[2].fire("click");assert.equal(ids["exam-panel"].hidden,false);assert.equal(ids["practice-panel"].hidden,true);
 assert.equal(descendants(ids.exam).filter(n=>n.tag==="textarea").length,5);
 const firstCase=cases[0].id;

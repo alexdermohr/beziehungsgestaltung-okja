@@ -15,7 +15,9 @@ function save(){
   $("storage-note").textContent=persist?"Fortschritt und Entwürfe bleiben in diesem Browser. Freitext wird nicht automatisch bewertet.":"Browser-Speicher nicht verfügbar. Fortschritt bleibt nur bis zum Schließen dieser Seite erhalten.";
 }
 let mode="review",queue=[],cursor=0,selectedCase=cases[0].id;
-const topicsSelect=$("topic"), levelSelect=$("level");
+const topicsSelect=$("topic"), levelSelect=$("level"), basisSelect=$("basis");
+const initialBasis=new URLSearchParams(globalThis.location?.search||"").get("basis");
+if(["worksheet","reader"].includes(initialBasis))basisSelect.value=initialBasis;
 for(const [id,name] of Object.entries(topics))topicsSelect.append(option(name,id));
 for(const c of cases)$("case-select").append(option(c.title,c.id));
 function refreshStats(){
@@ -29,7 +31,7 @@ function sourceLine(q){
   q.sources.forEach((s,i)=>{if(i)p.append(" · ");p.append(link(sourceNames[s]||s,"analyse.html#quelle-"+s))});return p;
 }
 function makeQueue(){
-  queue=eligible(questions,state,{mode,topic:topicsSelect.value,level:levelSelect.value});cursor=0;renderPractice();
+  queue=eligible(questions,state,{mode,topic:topicsSelect.value,level:levelSelect.value,basis:basisSelect.value});cursor=0;renderPractice();
 }
 function renderPractice(){
   refreshStats();const panel=$("practice");panel.replaceChildren();
@@ -88,7 +90,7 @@ function renderExam(){
   const refs=element("p",undefined,"learning-source");refs.append("Nachlesen: ",link("Prüfungsstruktur","analyse.html#pruefung")," · ",link("Kinderschutz","analyse.html#schutz")," · ",link("Konzeptentwicklung","analyse.html#konzept")," · ",link("Beziehungsarbeit","analyse.html#beziehung"));root.append(refs);
 }
 document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
-topicsSelect.addEventListener("change",makeQueue);levelSelect.addEventListener("change",makeQueue);
+topicsSelect.addEventListener("change",makeQueue);levelSelect.addEventListener("change",makeQueue);basisSelect.addEventListener("change",makeQueue);
 $("case-select").addEventListener("change",e=>{selectedCase=e.target.value;renderExam()});
 $("reset").addEventListener("click",()=>{if(confirm("Alle Lernbewertungen und Texte dieses Lernmodus in diesem Browser löschen?")){state=fresh();save();setMode(mode)}});
-save();setMode("review");
+save();setMode(initialBasis==="worksheet"||initialBasis==="reader"?"all":"review");
