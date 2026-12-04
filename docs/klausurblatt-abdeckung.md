@@ -32,3 +32,12 @@ Ergänzende Unterrichtsgrundlage: bereitgestelltes zweiseitiges Klausurblatt, Au
 Die kritische Reflexion der Podcastdebatten ist als eigene Einordnung gekennzeichnet. Die Unterrichts-Transferhilfen werden nicht als zusätzliche Reader-PDFs gezählt.
 
 Quellenabgleich: Die lokal vorhandene Leseprobe von Sturzenhecker/Deinet (ISBN 978-3-7799-0974-3) nennt 2007 und die drei Ebenen der Konzeptentwicklung. Simon (2024) referiert Michel-Schwarze (2007) zur Klientifizierung und Expertokratie; Schröder verweist bei Offenheit/Halt auf Böhnisch et al. (1998).
+
+## Ergänzender Abgleich mit Unterrichtsmaterial vom 30.11.2026
+
+25 Dateien im bereitgestellten Heim-PC-Ordner: 14 JPEG-Tafelbilder, 5 PNG-Übersichten, 5 PDFs und 1 DOCX. 24 inhaltlich erschlossen (Text bzw. Bildlektüre/Texterkennung); das bildbasierte PDF zu eigener Emotion und Verstrickung ist noch nicht vollständig lesbar geprüft. Randnotizen einzelner Fotos sind nicht sicher entzifferbar. Keine vollständigen Unterrichtsoriginale veröffentlicht.
+
+- Borg-Laufs/Grawe, Salutogenese, systemischer Blick, Verweigerung: vorhandene Inhalte bestätigt, Rückkopplungen von Selbstwertverletzung und Widerstandsressourcen konkretisiert.
+- Schröder, Simon, Gesprächsführung/Rollenspiel: vorhandene Inhalte bestätigt; Rollenklarheit, gemeinsame Beziehungsgestaltung und asymmetrische Verantwortung als eigene fachliche Synthese ergänzt. Adultismus als Vergleichsbegriff gekennzeichnet.
+- LF6-Konzeptentwicklung, fünf Kompetenzdimensionen, Schutzspannungen, Settings, Paritätische-Tafelbilder: weitgehend vorhanden; Feedbackkultur, positive und rechteorientierte Prävention und zusätzliche Wirkungsebenen konkretisiert.
+- Unterrichtsfall Leon: didaktisch gekürzt und paraphrasiert, fünf Aufgaben mit Musterantworten/Kriterien im Lernmodus hinzugefügt. Original bleibt privat.

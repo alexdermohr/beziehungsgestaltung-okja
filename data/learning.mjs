@@ -886,5 +886,42 @@ export const cases = [
       "Wirkung, Mechanismus, Risiko, Gegenmaßnahme und Indikator; beide Ebenen."
     ]
   ]
+},
+{
+  "id": "case-leon-lf26",
+  "title": "Unterrichtsfall Leon: Vertrauen, Mitbestimmung und Schutz",
+  "story": "Didaktisch gekürzte und paraphrasierte Fassung des bereitgestellten Unterrichtsfalls (LF2/LF6). Leon (15) besucht einen freiwilligen offenen Treff. Er produziert selbstständig Beats; sein gemeinsam geplantes Musikprojekt wurde wegen anderer Anschaffungen verschoben, worauf er sich aus der Planung zurückzog. Er lebt mit Mutter und jüngerer Schwester; der getrennt lebende Vater hat unregelmäßigen Kontakt. Inzwischen kommt Leon unregelmäßig, ist oft erschöpft, sucht Essen und Waschmöglichkeiten und wirkt bei Fragen oder Regeln gereizt. Er berichtet seiner Vertrauensperson Frau Krüger, dass er häufig seine Schwester versorgt, zu Hause Lebensmittel fehlen, die Mutter ihn beschimpft und bei einem Streit gegen eine Tür gestoßen und hinausgeschickt habe. Er übernachtet öfter bei Freunden, ohne verlässlichen Schlafplatz. Er wünscht Normalität, fürchtet aber Folgen für Mutter und Schwester und einen weiteren Kontrollverlust durch Erwachsene. Nach der transparenten Ankündigung fachlicher Beratung zieht er sich im Gespräch zurück, kommt aber am nächsten Tag wieder. Im Team stehen die Sorge um unmittelbaren Schutz (Herr Yilmaz), der Erhalt des Vertrauens (Jana) und ein transparentes, beteiligendes Vorgehen (Frau Krüger) im Raum. Perspektive der Mutter, Lage der Schwester und bisherige Hilfen sind nicht gesichert.",
+  "tasks": [
+    [
+      "1a · Verstehen und Analysieren",
+      "Analysiere Leon, Frau Krüger und die Mutter getrennt: Bedürfnisse, Ressourcen/Interessen und Herausforderungen. Beziehe bei Leon Entwicklungsaufgaben ein und kennzeichne Annahmen.",
+      "Leon: Hinweise auf beeinträchtigte Sicherheit, Orientierung/Kontrolle, Bindung und Selbstwert; Ressourcen: Musikkompetenz, Initiative, Peers, fortbestehender Kontakt zur Einrichtung. Entwicklungsaufgaben: Autonomie, Identität, Zugehörigkeit, schulisch-berufliche Perspektive und altersangemessene Verantwortung. Frau Krüger: Beziehung und Schutz verbinden, emotionale eigene Reaktion reflektieren, Ressourcen sind Zugang, Team, Beratung. Mutter: finanzielle Belastung und wechselnde Arbeitszeiten werden nur von Leon berichtet; denkbare Bedürfnisse nach Entlastung, Sicherheit und Unterstützung sind Hypothesen. Gemeinsame positive Momente sind eine mögliche Ressource, entschuldigen aber keine Gewalt. Schwester und Versorgung mitprüfen.",
+      "Drei Perspektiven; je Bedürfnisse, Ressourcen und Herausforderungen; Entwicklungsaufgaben; Beobachtung/Aussage/Annahme trennen."
+    ],
+    [
+      "1b · Fachwissenschaftlich begründete Arbeitshypothesen",
+      "Formuliere zwei überprüfbare Arbeitshypothesen, jeweils mit Fallbeleg, Theoriebezug, Alternativerklärung und Handlungsfolge.",
+      "H1: Widersprüchliche Reaktionen zu Hause und das verschobene Musikprojekt könnten nach Grawe/Borg-Laufs Orientierung/Kontrolle und Selbstwert beeinträchtigen; Leons Rückzug und Protest könnten Selbstschutz oder berechtigte Kritik an realer Scheinbeteiligung sein. Prüfen durch seine Perspektive und echte Entscheidungsspielräume. H2: Familiäre Belastung und unsichere Versorgung könnten Bindungssicherheit und Kohärenz beeinträchtigen; Humor, Musik und Peers könnten entlasten. Alternativ sind Müdigkeit und Rückzug durch andere Belastungen mitbedingt; verlässlichen Kontakt, Bedürfnisse und aktuellen Schutzbedarf klären. Schutzschritte nicht vom Beweis der psychologischen Hypothesen abhängig machen.",
+      "Zwei unterscheidbare Hypothesen; konkrete Fallbelege; Fachmodelle; prüfbare Alternativen; keine Diagnose."
+    ],
+    [
+      "2a · Entscheiden und Planen",
+      "Entwickle ein begründetes Vorgehen für Frau Krüger, das Beziehung, Kommunikation und Schutz verbindet.",
+      "Leon ohne Gesprächsdruck begrüßen und seine Sorge vor Kontrollverlust anerkennen; konkrete Wahlmöglichkeiten (Ort, Zeitpunkt, Begleitung, Kommunikationsform) und klare Grenzen der Vertraulichkeit anbieten. Aktuelle Sicherheit, Schlafplatz, Versorgung und mögliche Gefährdung der Schwester zeitnah klären. Aussagen und Beobachtungen sachlich dokumentieren, zuständiges Team/Trägerverfahren und IseF-Beratung nutzen; Leon soweit wirksamer Schutz nicht gefährdet wird beteiligen. Erziehungsberechtigte nicht unreflektiert einbeziehen, wenn dadurch Schutz gefährdet werden könnte; bei akuter Gefahr unverzüglich zuständige Hilfe organisieren. Zuständigkeiten, nächster Kontakt und Rückmeldungen vereinbaren. Beziehung auch bei Ablehnung fortsetzen, keine absolute Geheimhaltung versprechen.",
+      "Rogers, Containment, Rollenklarheit und transparente Schutzverantwortung; konkrete Sicherheitsklärung; Beteiligung; kein erzwungenes Geständnis."
+    ],
+    [
+      "2b · Zwei Präventionsangebote und Konzeptentwicklung",
+      "Plane zwei unterschiedliche Angebote mit Wirkungsziel, Handlungsziel, Umsetzung, Beteiligung und Theoriebezug; leite Konzeptänderungen ab.",
+      "A: Offene Ansprech- und Versorgungszeit mit freiwilligem Essen, Ruhe, niedrigschwelliger Beratung und Wahl der Vertrauensperson. Wirkungsziel: leichter Zugang zu Unterstützung, mehr Orientierung und Sicherheit. Handlungsziel: feste erreichbare Zeit, Teamzuständigkeit, verständliche Schutz- und Hilfswege; Jugendliche gestalten Zeit, Zugang und Feedback mit. B: partizipatives Musiklabor: Wirkungsziel Selbstwirksamkeit, Zugehörigkeit und Kompetenzerleben; Handlungsziel transparenter Materialrahmen und gemeinsam vergebene Entscheidungsrechte, regelmäßige offene Sessions mit erreichbaren Teilzielen. Jugendliche bestimmen Inhalt, Budgetprioritäten und Regeln mit. Beide auswerten; Konzeption um nachvollziehbare Beteiligung, Beschwerde, Schutzabläufe, Kooperation, Ressourcen und Reflexion ergänzen. Angebote ersetzen keine konkrete Gefährdungseinschätzung.",
+      "Zwei unterschiedliche Settings/Schwerpunkte; beide Zielarten, konkrete Umsetzung, reale Mitbestimmung, fachlicher Mechanismus, dauerhafte Konzeptfolge."
+    ],
+    [
+      "2c · Antizipieren",
+      "Antizipiere Wirkungen und Nebenwirkungen des Vorgehens und der beiden Angebote für Leon und die Einrichtung.",
+      "Individuell: verlässlicher Kontakt kann Vertrauen stabilisieren, transparente Schritte können Orientierung fördern, aber auch Angst oder Rückzug auslösen. Schutz und Beteiligung nicht gegeneinander ausspielen: Rückmeldungen geben, Wahlräume schützen, Hilfen fachlich prüfen. Musikprojekt kann Zugehörigkeit und Selbstwert fördern; erneute Verschiebung oder dominante Peers können Vertrauen schädigen; verbindliches Budget, faire Rollen und Kritikmöglichkeiten. Offene Beratung/Versorgung kann Scham und Zugangshürden senken, aber bei Etikettierung stigmatisieren; universellen, diskreten Zugang sichern. Institutionell: Zuständigkeiten und Beteiligungskultur verbessern, Ressourcenbedarf und mögliche Überlastung prüfen. Indikatoren: Leons eigene Einschätzung, verlässlicher Schlaf-/Hilfszugang, nachvollziehbare Entscheidungen, Kenntnis von Beschwerdewegen, Teamreflexion. Keine Wirkung aus bloßer Teilnahme ableiten.",
+      "Mechanismus, mögliche Wirkung, Risiko, Gegenmaßnahme und Beobachtungskriterium; individuelle und institutionelle Ebene; Freiwilligkeit, Selbstbestimmung, Vertrauen und Schutz."
+    ]
+  ]
 }
 ];
