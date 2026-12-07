@@ -8,6 +8,8 @@ Thematisch gegliederte Lern- und Prüfungswebseite zur **Lernfeldprüfung PT2, S
 | --- | --- |
 | [Themenübersicht](index.html) | Acht Themen mit Kernaussagen und Verknüpfungen; Einstiegspunkt der Webseite. |
 | [Themenwissen](analyse.html) | Zusammengeführte Fachinhalte, Begriffsklärungen, Praxisbeispiele, Spannungsfelder und Prüfungsbezug. |
+| [Klausur](klausur.html) | Gebündeltes LF2/LF6-Wissen, zwei Schwerpunktperspektiven, Transfermatrix und 180-Minuten-Lernplan. |
+| [Lernmodus](lernen.html) | Wiederholung, Klausurfokus und frei erfundene Probeklausur mit Lösungskriterien. |
 | [Fallwerkstatt](fallwerkstatt.html) | Acht Arbeitsschritte am ausdrücklich fiktiven Fall, freiwillige Lernnotizen im Browser. |
 
 Die acht Themen sind: Grundlagen der OKJA; professionelle Beziehungsarbeit; psychische Grundbedürfnisse und Entwicklung; Haltung und Kommunikation; Konzeptentwicklung; Beteiligung und Prävention; Schutzverantwortung als Anwendungskontext; Prüfungstransfer.
