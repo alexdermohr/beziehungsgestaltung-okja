@@ -2,6 +2,7 @@
 export const questions = [
   {
     "id": "q01",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -28,6 +29,7 @@ export const questions = [
   },
   {
     "id": "q03",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Beschreiben (I–II)",
@@ -53,6 +55,7 @@ export const questions = [
   },
   {
     "id": "q05",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -90,6 +93,7 @@ export const questions = [
   },
   {
     "id": "q08",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erklären (II)",
@@ -127,6 +131,7 @@ export const questions = [
   },
   {
     "id": "q11",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -177,6 +182,7 @@ export const questions = [
   },
   {
     "id": "q15",
+    "klausurFocus": true,
     "topic": "kommunikation",
     "level": "Wissen",
     "operator": "Erklären (II)",
@@ -216,6 +222,7 @@ export const questions = [
   },
   {
     "id": "q18",
+    "klausurFocus": true,
     "topic": "kommunikation",
     "level": "Transfer",
     "operator": "Erörtern (III)",
@@ -346,6 +353,7 @@ export const questions = [
   },
   {
     "id": "q28",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Definieren (I)",
@@ -359,6 +367,7 @@ export const questions = [
   },
   {
     "id": "q29",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -371,6 +380,7 @@ export const questions = [
   },
   {
     "id": "q30",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Transfer",
     "operator": "Analysieren (II–III)",
@@ -384,6 +394,7 @@ export const questions = [
   },
   {
     "id": "q31",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Beschreiben (I–II)",
@@ -397,6 +408,7 @@ export const questions = [
   },
   {
     "id": "q32",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Erklären (II)",
@@ -447,6 +459,7 @@ export const questions = [
   },
   {
     "id": "q36",
+    "klausurFocus": true,
     "topic": "pruefung",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -487,6 +500,7 @@ export const questions = [
 ,
 {
     "id": "kb01",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -499,6 +513,7 @@ export const questions = [
   },
   {
     "id": "kb02",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -511,6 +526,7 @@ export const questions = [
   },
   {
     "id": "kb03",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -535,6 +551,7 @@ export const questions = [
   },
   {
     "id": "kb05",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Transfer",
     "operator": "Analysieren",
@@ -547,6 +564,7 @@ export const questions = [
   },
   {
     "id": "kb06",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -559,6 +577,7 @@ export const questions = [
   },
   {
     "id": "kb07",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -571,6 +590,7 @@ export const questions = [
   },
   {
     "id": "kb08",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -583,6 +603,7 @@ export const questions = [
   },
   {
     "id": "kb09",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Transfer",
     "operator": "Entwickeln",
@@ -595,6 +616,7 @@ export const questions = [
   },
   {
     "id": "kb10",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -607,6 +629,7 @@ export const questions = [
   },
   {
     "id": "kb11",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -679,6 +702,7 @@ export const questions = [
   },
   {
     "id": "kb17",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Nennen",
@@ -703,6 +727,7 @@ export const questions = [
   },
   {
     "id": "kb19",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Nennen",
@@ -739,6 +764,7 @@ export const questions = [
   },
   {
     "id": "kb22",
+    "klausurFocus": true,
     "topic": "pruefung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -772,7 +798,223 @@ export const questions = [
     "sources": [],
     "basis": "Klausurblatt LF2/LF6",
     "anchor": "lf2-entwicklung"
-  }
+  },
+{
+  "id": "kf01",
+  "topic": "beduerfnisse",
+  "level": "Wissen",
+  "operator": "Erläutern",
+  "prompt": "Erkläre die vier Entwicklungsaufgaben nach Quenzel/Hurrelmann jeweils in individueller und gesellschaftlicher Dimension.",
+  "answer": "Qualifizieren: Fähigkeiten entwickeln und Bildung/Beruf/Existenzsicherung erschließen. Binden: Identität, Ablösung und Bindungsfähigkeit; tragende Sozialbeziehungen. Konsumieren: selbstbestimmte Freizeit, Erholung, Lebensstil; souveräner Umgang mit Kultur, Medien und Konsum. Partizipieren: eigenes Werte- und Normensystem; gesellschaftliche und politische Mitgestaltung.",
+  "criteria": "Alle vier Aufgaben mit beiden Dimensionen; keine Verwechslung mit Grundbedürfnissen.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "entwicklung"
+},
+{
+  "id": "kf02",
+  "topic": "beduerfnisse",
+  "level": "Wissen",
+  "operator": "Erklären",
+  "prompt": "Was bedeuten Individuation, soziale Integration und produktive Realitätsverarbeitung?",
+  "answer": "Individuation: eigenständige Persönlichkeit. Integration: Zugehörigkeit und gesellschaftliche Teilhabe. Produktive Realitätsverarbeitung: aktive Gestaltung der eigenen Entwicklung im Wechselspiel innerer (psychisch/körperlich) und äußerer (sozial/materiell) Realität. Beide Entwicklungsziele können in Spannung stehen.",
+  "criteria": "Beide Ziele, aktive Rolle und beide Realitäten; keine reine Anpassungstheorie.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "entwicklung"
+},
+{
+  "id": "kf03",
+  "topic": "beduerfnisse",
+  "level": "Transfer",
+  "operator": "Analysieren",
+  "prompt": "Ein Jugendlicher übernimmt zu Hause regelmäßig Betreuung und hat kaum Zeit für Schule, Peers oder Freizeit. Analysiere mögliche Entwicklungserschwernisse.",
+  "answer": "Qualifizieren: weniger Lernzeit. Binden: eingeschränkte Ablösung, eigene Beziehungen oder Loyalitätskonflikte. Konsumieren: geringe Regeneration und Freiräume. Partizipieren: Verantwortung ohne entsprechenden Einfluss möglich. Kompetenzen und familiäre Ressourcen anerkennen; Umfang, Zwang, Entlastung und tatsächliche Sicht klären. Nicht jede Mithilfe ist Parentifizierung.",
+  "criteria": "Alle vier Aufgaben differenziert, Ressourcen, Bedingtheit und Perspektive.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "entwicklung"
+},
+{
+  "id": "kf04",
+  "topic": "beduerfnisse",
+  "level": "Transfer",
+  "operator": "In Beziehung setzen",
+  "prompt": "Unterscheide Bindungsbedürfnis nach Grawe von der Entwicklungsaufgabe Binden.",
+  "answer": "Bindung ist ein psychisches Grundbedürfnis nach bedeutsamer, verlässlicher Beziehung; Binden ist eine Entwicklungsanforderung, die Identität, Ablösung, Bindungsfähigkeit und soziale Beziehungen einschließt. Bedürfnisbefriedigung kann Entwicklung unterstützen, ist aber keine eindeutige Zuordnung.",
+  "criteria": "Begriffe trennen und Zusammenhang erläutern.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "perspektive"
+},
+{
+  "id": "kf05",
+  "topic": "beziehung",
+  "level": "Transfer",
+  "operator": "Analysieren",
+  "prompt": "Eine Fachkraft reagiert gereizt auf den Rückzug eines Jugendlichen. Welche eigenen Bedürfnisse könnten eine Rolle spielen?",
+  "answer": "Bindung: Sorge um Beziehung; Kontrolle: Unsicherheit; Selbstwert: mögliche Kränkung; Unlustvermeidung: Konfliktbelastung. Das sind mögliche Deutungen, keine gesicherten Motive. Auftrag, institutionelle Grenzen, alternative Erklärung und eigene Reaktion reflektieren; Team/Supervision nutzen.",
+  "criteria": "Vier Bedürfnisse, plausible Alternativen, professionelle Verantwortung, keine Diagnose.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "fachkraftperspektive"
+},
+{
+  "id": "kf06",
+  "topic": "beziehung",
+  "level": "Transfer",
+  "operator": "Beurteilen",
+  "prompt": "Ein Jugendlicher kritisiert eine Teamentscheidung. Die Fachkraft hält das für Übertragung. Beurteile.",
+  "answer": "Frühere Beziehungserfahrungen könnten Erwartungen beeinflussen. Die aktuelle Kritik kann aber begründet sein: reale Macht- und Ressourcenentscheidung prüfen, institutionellen Anteil anerkennen, eigene Gegenübertragung reflektieren, Widerspruch als konstruktive Reibung zulassen.",
+  "criteria": "Theorie plus Gegenbeleg; keine Psychologisierung berechtigter Kritik.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "transfermatrix"
+},
+{
+  "id": "kf07",
+  "topic": "beduerfnisse",
+  "level": "Transfer",
+  "operator": "Erklären",
+  "prompt": "Wie können sich Bedürfnisverletzungen in Familie und Jugendhaus gegenseitig verstärken?",
+  "answer": "Unterschiedliche Umfelder sind verbunden. Erlebte Fremdbestimmung oder Beschämung kann Misstrauen fördern; erneute reale Ausschlüsse können Erwartungen bestätigen, Rückzug auslösen und Zugang zu Ressourcen verschlechtern. Alternative Ursachen und Schutzfaktoren prüfen; keine moralische Gleichsetzung und keine zwangsläufige Kausalität.",
+  "criteria": "Systemischer Mechanismus, Rückkopplung, vorsichtige Deutung.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "theorie"
+},
+{
+  "id": "kf08",
+  "topic": "beziehung",
+  "level": "Wissen",
+  "operator": "Unterscheiden",
+  "prompt": "Was ist Parentifizierung? Wann ist Verantwortungsübernahme entwicklungsfördernd?",
+  "answer": "Parentifizierung: altersunangemessene instrumentelle oder emotionale Übernahme von Erwachsenenaufgaben. Freiwillige, begrenzte, entwicklungsangemessene Verantwortung mit Handlungsmacht, Unterstützung, Rückzugsmöglichkeit und Zugehörigkeit unabhängig von Leistung kann Entwicklung fördern.",
+  "criteria": "Nicht jede Mithilfe pathologisieren; Erwachsenenverantwortung bleibt bestehen.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "theorie"
+},
+{
+  "id": "kf09",
+  "topic": "beziehung",
+  "level": "Transfer",
+  "operator": "Begründen",
+  "prompt": "Wie hältst du Beziehung und professionelle Verantwortung auseinander, wenn eine Jugendliche keine Beratung möchte?",
+  "answer": "Ein Nein respektieren, zweckoffenen Kontakt ermöglichen, Grenzen und Zuständigkeiten klären. Eigene Enttäuschung aushalten; keine Rollenumkehr, keine Erzwingung von Offenlegung. Bei gewichtigen Anhaltspunkten dennoch Schutzverfahren nach Zuständigkeit nutzen.",
+  "criteria": "Freiwilligkeit, Containment, Rollenklarheit, Schutzgrenze.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "theorie"
+},
+{
+  "id": "kf10",
+  "topic": "praevention",
+  "level": "Wissen",
+  "operator": "Unterscheiden",
+  "prompt": "Erkläre primäre, sekundäre und tertiäre Prävention; unterscheide Verhaltens- und Verhältnisprävention.",
+  "answer": "Primär: Risiken vorbeugen; sekundär: bei erhöhtem Risiko/Anzeichen früh gegensteuern; tertiär: nach Problemen Folgeschäden/Wiederholung vermindern. Verhalten: Kompetenzen und Hilfszugang stärken. Verhältnisse: Bedingungen und Strukturen verändern. Notwendige Schutzintervention bleibt eigenständig.",
+  "criteria": "Drei Ebenen, beide Ansätze und keine Gleichsetzung mit § 8a.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "handeln"
+},
+{
+  "id": "kf11",
+  "topic": "praevention",
+  "level": "Transfer",
+  "operator": "Beurteilen",
+  "prompt": "Ein Jugendhausprojekt schafft Entlastung von familiären Belastungen. Ist das schon ausreichender Kinderschutz?",
+  "answer": "Nein, mögliche Entlastung, Ressourcen und Bindung können präventiv wirken, beseitigen aber familiäre Ursachen nicht automatisch. Risiken wie Schuldgefühle oder zusätzlicher Druck prüfen. Bei gewichtigen Anhaltspunkten Schutzverfahren parallel; tatsächlichen Zugang zu Hilfe und Sicherheit prüfen.",
+  "criteria": "Kompensation vs. Ursachen, Prävention vs. Intervention, Wirkungsprüfung.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "handeln"
+},
+{
+  "id": "kf12",
+  "topic": "konzept",
+  "level": "Wissen",
+  "operator": "Erläutern",
+  "prompt": "Nenne die vier formalen Qualitätsstandards und die drei fachlich-inhaltlichen Ansätze. Unterscheide deren Funktion.",
+  "answer": "Standards: rechtliche Grundlagen, fachlich begründete bedarfsbezogene operationalisierte Ziele, Partizipation, Reflexion/Evaluation/Weiterentwicklung. Ansätze: Beziehungsarbeit, Subjekt-/Bildungsorientierung, Sozialraum-/Aneignungsorientierung. Standards strukturieren Qualität des Vorgehens; Ansätze dessen fachlichen Inhalt.",
+  "criteria": "Vier plus drei; nicht mit den OKJA-Prinzipien vermengen.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "konzept"
+},
+{
+  "id": "kf13",
+  "topic": "konzept",
+  "level": "Wissen",
+  "operator": "Unterscheiden",
+  "prompt": "Worin unterscheiden sich Leitbild, Konzept, Konzeption und die drei Ebenen der Konzeptentwicklung?",
+  "answer": "Leitbild: Werte/Haltung. Konzept: begründete Ausrichtung und Ziele. Konzeption: verbindliche konkrete Ausgestaltung. Ebenen: Alltagshandeln, Grundkonzept der Einrichtung/des Verbandes, Wirksamkeitsdialog mit Finanziers. Die beiden Dreiergruppen sind nicht identisch.",
+  "criteria": "Alle sechs Begriffe, klarer Unterschied, Rückkopplung.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "konzept"
+},
+{
+  "id": "kf14",
+  "topic": "konzept",
+  "level": "Transfer",
+  "operator": "Entwickeln",
+  "prompt": "Formuliere ein Wirkungsziel, ein Handlungsziel und je einen Indikator für mehr Mitbestimmung.",
+  "answer": "Wirkungsziel: Jugendliche erleben tatsächlichen Einfluss. Handlungsziel: Team vereinbart zugängliche Entscheidungsverfahren und Rückmeldetermine mit Jugendlichen. Handlungsindikator: Verfahren eingerichtet und genutzt. Wirkungsindikator: Jugendliche berichten und zeigen nachvollziehbar, dass Entscheidungen beeinflusst werden. Durchführung garantiert Wirkung nicht.",
+  "criteria": "Zielarten und Indikatoren unterscheiden, keine Besuchszahl als Wirkungsbeweis.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "handeln"
+},
+{
+  "id": "kf15",
+  "topic": "okja",
+  "level": "Transfer",
+  "operator": "Beurteilen",
+  "prompt": "Jugendliche dürfen Themen auswählen, aber nicht das Budget bestimmen. Ist das automatisch Scheinpartizipation?",
+  "answer": "Nein. Begrenzte Mitbestimmung kann real sein; vorgetäuschter Einfluss ist Scheinpartizipation. Begründbare Grenzen: Recht, Schutz, Rechte anderer und tatsächliche Ressourcen. Weitere Spielräume, Verfahren und Rückmeldungen aushandeln. Professionelle Verantwortung bleibt bei Fachkräften.",
+  "criteria": "Keine falsche Dichotomie, echte Entscheidungsmacht und Grenzen.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "konzept"
+},
+{
+  "id": "kf16",
+  "topic": "schutz",
+  "level": "Transfer",
+  "operator": "Begründen",
+  "prompt": "Was macht eine partizipative Schutzkonzeption aus und wie unterscheidet sie sich von der Fallintervention?",
+  "answer": "Gemeinsame Risikoanalyse, Rechteinformation, Regeln, frei wählbare Vertrauenspersonen soweit möglich, externe/interne Beschwerden, Interventionsplan, Zuständigkeiten, Schulung, Evaluation. Sie schafft Präventions- und Verfahrensbedingungen; bei gewichtigen Anhaltspunkten ist die konkrete Gefährdungseinschätzung nach § 8a/Trägervereinbarung nötig.",
+  "criteria": "Institutionelle Verantwortung, Beteiligung, Beschwerden auch gegen Fachkräfte, konkrete Intervention.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "schutz"
+},
+{
+  "id": "kf17",
+  "topic": "pruefung",
+  "level": "Transfer",
+  "operator": "Antizipieren und diskutieren",
+  "prompt": "Eine Einrichtung führt gemeinsam vereinbarte Entscheidungsspielräume ein. Antizipiere Chancen, Risiken und Gegenmaßnahmen auf individueller und institutioneller Ebene.",
+  "answer": "Individuell mögliche Selbstwirksamkeit und Zugehörigkeit; Dominanz, Überforderung, Enttäuschung; Rollen/Einfluss verteilen, freiwillige Teilnahme. Institutionell Verbindlichkeit und weniger Machtmissbrauch; Ressourcenmangel oder Bürokratie; Zuständigkeiten und Revision. Wirkung an erlebtem Einfluss und realen Entscheidungen prüfen, begründet abwägen.",
+  "criteria": "Mechanismus, Chance, Risiko, Gegenmaßnahme, Indikator, begründetes Urteil.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "antizipation"
+},
+{
+  "id": "kf18",
+  "topic": "pruefung",
+  "level": "Transfer",
+  "operator": "Entwickeln",
+  "prompt": "Wie leitest du zwei komplementäre Handlungsmöglichkeiten aus einer Analyse ab, ohne einen fertigen Projekttyp vorzugeben?",
+  "answer": "Konkrete Bedarfslage und Hypothese wählen. Eine individuell-relationale und eine strukturell-institutionelle Richtung können sich ergänzen. Je Zielgruppe, Wirkung, Handlung, Umsetzung, Beteiligung, Theorie, Schutzbezug, Ressourcen, Konzeption und Prüfung begründen. Aufgabenstellung entscheidet, ob zwei Angebote gefordert sind.",
+  "criteria": "Zwei verschiedene Hebel, bedarfsbezogen, umsetzbar, präventive Wirkung und Grenze.",
+  "sources": [],
+  "basis": "Klausurfokus LF2/LF6",
+  "anchor": "handeln"
+}
 ];
 export const cases = [
   {
@@ -921,6 +1163,44 @@ export const cases = [
       "Antizipiere Wirkungen und Nebenwirkungen des Vorgehens und der beiden Angebote für Leon und die Einrichtung.",
       "Individuell: verlässlicher Kontakt kann Vertrauen stabilisieren, transparente Schritte können Orientierung fördern, aber auch Angst oder Rückzug auslösen. Schutz und Beteiligung nicht gegeneinander ausspielen: Rückmeldungen geben, Wahlräume schützen, Hilfen fachlich prüfen. Musikprojekt kann Zugehörigkeit und Selbstwert fördern; erneute Verschiebung oder dominante Peers können Vertrauen schädigen; verbindliches Budget, faire Rollen und Kritikmöglichkeiten. Offene Beratung/Versorgung kann Scham und Zugangshürden senken, aber bei Etikettierung stigmatisieren; universellen, diskreten Zugang sichern. Institutionell: Zuständigkeiten und Beteiligungskultur verbessern, Ressourcenbedarf und mögliche Überlastung prüfen. Indikatoren: Leons eigene Einschätzung, verlässlicher Schlaf-/Hilfszugang, nachvollziehbare Entscheidungen, Kenntnis von Beschwerdewegen, Teamreflexion. Keine Wirkung aus bloßer Teilnahme ableiten.",
       "Mechanismus, mögliche Wirkung, Risiko, Gegenmaßnahme und Beobachtungskriterium; individuelle und institutionelle Ebene; Freiwilligkeit, Selbstbestimmung, Vertrauen und Schutz."
+    ]
+  ]
+},
+{
+  "id": "case-probeklausur-180",
+  "title": "Probeklausur LF2/LF6 · 180 Minuten",
+  "duration": 180,
+  "taskMinutes": [
+    45,
+    35,
+    50,
+    25
+  ],
+  "story": "Eigenständig erfundener Übungsfall, keine echte oder vorhergesagte Klausur. Noa (16) besucht ein Jugendzentrum und hat zusammen mit zwei anderen Jugendlichen eine offene Fahrrad-Reparaturidee ausgearbeitet. Noa hat Material gesammelt und anderen erklärt, wie man Bremsen einstellt. Die Fachkraft Deniz hatte zugesagt, den Vorschlag ins Team mitzunehmen; sie hatte keine endgültige Budgetzusage gegeben. Wegen eines teuren Gebäudeschadens kürzt das Team den Projekttopf, ohne den Jugendlichen vorher eine Mitsprache oder Erklärung zu ermöglichen. Eine Gruppe bekommt noch Material für ihr Turnier. Noa sagt: „Dann braucht ihr uns auch gar nicht zu fragen“, legt Werkzeug zurück und kommt eine Woche kaum noch. Später erzählt Noa Deniz, zu Hause seit Monaten häufig den jüngeren Bruder zu betreuen, auch wenn am nächsten Tag Schule ist. Ein erwachsener Angehöriger sage oft, Noa sei egoistisch, wenn Noa sich mit Freunden treffen wolle. Noa ist manchmal sehr müde, hält aber Kontakt zu einer Freundin, mag technische Aufgaben und möchte einen Praktikumsplatz finden. Über die genaue Versorgung und aktuelle Sicherheit des Bruders sowie die Sicht der Erwachsenen ist nichts Weiteres bekannt. Deniz ist verunsichert, weil Noa sich zurückgezogen hat, und ärgert sich über die Teamentscheidung. Deniz möchte den Kontakt halten, fürchtet aber, Erwartungen zu wecken, die das Team nicht erfüllen kann. Eine Kollegin schlägt vor, Noa ein verpflichtendes Beratungsgespräch anzubieten; ein anderer Kollege hält die Sache für eine gewöhnliche Enttäuschung. Die Einrichtung hat einen offenen Treff und ein kleines Materialbudget, aber kein transparentes Verfahren zur Beteiligung an Ressourcenentscheidungen.",
+  "tasks": [
+    [
+      "1a · Analysieren / Perspektivübernahme",
+      "Analysiere die subjektive Perspektive von Noa anhand der vier psychischen Grundbedürfnisse. Analysiere anschließend die Perspektive von Deniz, insbesondere mit Blick auf die Entwicklungsaufgaben von Noa. Beziehe Ressourcen, Belastungen, Handlungsspielräume und relevante weitere Ebenen ein.",
+      "Noa: Bindung – Freundin und Deniz als mögliche Ressourcen, familiäre Verbundenheit und möglicher Mangel an Rückhalt; Kontrolle – Ausschluss von Budgetentscheidung, familiäre Verpflichtung, eigene Kritik; Selbstwert – Kompetenzen und Engagement, Beschämung durch Angehörigen und fehlende Anerkennung; Lust/Unlust – Reparaturinteresse und Peers als mögliche Entlastung, Müdigkeit und eingeschränkte Freizeit. Deniz: belegt sind Ärger und Unsicherheit, nicht bestimmte innere Motive. Eigene Bedürfnisse und Rollengrenzen reflektieren. Qualifizieren – Technik, Praktikum, Lernzeit; Binden – Beziehung, Peers, altersgerechte Ablösung; Konsumieren – Erholung und selbstbestimmte Freizeit; Partizipieren – Initiative, Einfluss und Verantwortung. Institution: reale Budgetgrenze, unzureichende Beteiligung/Transparenz, Teamkonflikt. Familie: Fürsorgelast und Beschämung berichtet, Umfang/Gefahr klären. Gruppe: ungleiche Ressourcenzuteilung, Kooperation möglich. Keine Diagnose.",
+      "Vier Grundbedürfnisse mit konkreten Fallbelegen und Ressourcen; vier Entwicklungsaufgaben aus fachlicher Perspektive; eigene Gefühle/Bedürfnisse und Handlungsmacht der Fachkraft; weitere Ebenen sinnvoll verbunden; Beobachtung/Bericht/Deutung getrennt."
+    ],
+    [
+      "1b · Arbeitshypothesen entwickeln",
+      "Entwickle zwei fachwissenschaftlich begründete, handlungsrelevante Arbeitshypothesen: eine zu Bindung und eine zur Erfahrung von Einfluss und Selbstbestimmung in der OKJA.",
+      "Bindung: Noas Rückzug könnte nach Grawe/Borg-Laufs mit dem Schutz vor erneuter Enttäuschung in bedeutsamen Beziehungen zusammenhängen; die familiäre Kritik und die Erfahrung fehlender Unterstützung im Jugendzentrum könnten sich gegenseitig verstärken. Die vertrauliche Mitteilung an Deniz und Freundschaft sprechen zugleich für vorhandene Beziehungsressourcen. Alternativ fehlen Zeit oder Energie. Im freiwilligen Kontakt Sicht und Erwartungen klären, verlässlich bleiben. Einfluss: Noas Kritik und Rückzug könnten eine nachvollziehbare Reaktion auf tatsächliche fehlende Mitgestaltung sein; nach Grawe Kontrolle/Selbstwert und nach Simon Machtasymmetrie/Expertokratie prüfen. Der Gebäudeschaden ist eine legitime Ressourcengrenze, aber keine Rechtfertigung fehlender Information. Gemeinsam reale Spielräume und Rückmeldungen klären; Reaktion und eigene Bewertung prüfen. Keine kausale Gewissheit.",
+      "Zwei unterscheidbare Hypothesen mit Fallbeleg, Deutung, Theoriebezug, Handlungsrelevanz und Überprüfbarkeit; Alternativen berücksichtigen; nicht als Diagnose oder Schuldzuweisung formulieren."
+    ],
+    [
+      "2a · Entwickeln und begründen",
+      "Entwickle zwei unterschiedliche, bedarfsbezogene Handlungsmöglichkeiten, die Beziehungsgestaltung, Entwicklung und Kindeswohlprävention verbinden. Formuliere je Wirkungs- und Handlungsziele, Umsetzung, Partizipation, fachlichen Wirkmechanismus und konzeptionelle Konsequenzen.",
+      "Eine mögliche Richtung: freiwilligen Kontakt wieder ermöglichen, Anteil der Einrichtung anerkennen, zuhören, Erwartungen/Vertraulichkeitsgrenzen und nächste Schritte klären; aktuelle Belastung und Schutzbedarf prüfen, ggf. § 8a-Verfahren, Team/IseF und zuständige Hilfen nutzen. Wirkungsziel: Noa erlebt verlässliche Anerkennung und zugängliche Hilfe; Handlungsziel: Deniz bietet zeitnah flexible Kontaktmöglichkeiten und vereinbart mit Noa Rückmeldungen. Zweite Richtung: Jugendliche entwickeln mit Team ein transparentes Verfahren für Material, alternative Ressourcen und faire Entscheidungen; echte Entscheidungsrechte innerhalb des Budgets, selbst gewählte Rollen, Kooperation und Ausstiegsmöglichkeit. Wirkungsziel: mehr Einfluss, Kompetenz, Zugehörigkeit; Handlungsziel: verbindliche Entscheidungsverfahren und Ressourcenrahmen. Beide an Noas Interessen anknüpfen, nicht als Sonderbehandlung etikettieren; notwendige Schutzschritte unabhängig vom Projekt. Konzeption: Zuständigkeiten, Budgettransparenz, Rechte, Beschwerden, Netzwerke, Qualitätsstandards und Evaluation verankern. Alternative fachlich begründete Angebote möglich.",
+      "Zwei komplementäre Hebel; je Fallbezug, Wirkungsziel, Handlungsziel, konkrete Umsetzung, freiwillige echte Beteiligung, Theorie/Bedürfnisse/Entwicklungsaufgaben, Präventionsbezug, Ressourcen, Schutzgrenze und nachhaltige Konzeption."
+    ],
+    [
+      "2b · Antizipieren und diskutieren",
+      "Antizipiere positive und negative Wirkungen beider Handlungsmöglichkeiten auf individueller und institutioneller Ebene. Diskutiere Zielkonflikte und entwickle Kriterien der Wirkungsprüfung.",
+      "Kontakt kann Bindung, Orientierung und Hilfezugang fördern; ungebetene Beratung oder unklare Versprechen können erneut Druck und Enttäuschung erzeugen. Freiwillige Zugänge, transparente Grenzen und professionelle Rollenklarheit; bei Schutzbedarf notwendige Schritte nicht vermeiden. Mitbestimmung kann Selbstwirksamkeit, Kompetenz und Zugehörigkeit fördern; Dominanz, Scheinpartizipation, Ressourcenknappheit und neue Fürsorgepflichten können das Gegenteil bewirken. Reale Budgetgrenzen, faire Rollen, keine Leistungspflicht, Beschwerdewege. Institutionell mehr Verbindlichkeit und Vertrauen, aber Zeit- und Ressourcenbedarf; praktikable Abläufe und regelmäßige Reflexion. Prüfen: vereinbarte Entscheidungen/Rückmeldungen tatsächlich umgesetzt, Noas eigene Sicht auf Einfluss und Beziehung, Entwicklungsgelegenheiten, Schutz und tatsächliche Hilfszugänge; andere Jugendliche und Ausschlüsse berücksichtigen. Keine Wirkung allein aus Anwesenheit ableiten. Im Konflikt Schutz und Rechte priorisieren, unnötige Fremdbestimmung vermindern.",
+      "Je Handlung plausible positive/negative Wirkmechanismen, individuelle/institutionelle Ebene, Gegenmaßnahme und Indikator, begründetes abwägendes Urteil, Umsetzung ≠ Wirkung."
     ]
   ]
 }
