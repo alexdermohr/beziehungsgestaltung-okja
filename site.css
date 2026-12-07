@@ -256,3 +256,11 @@ body.knowledge-ui { margin: 0; background: var(--bg); color: var(--body); font: 
   .bibliography-bottom { padding: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .topic-tile { transition: none; } }
+/* Klausur: schnelle Orientierung und lesbare Vertiefung. */
+.klausur-ui #kompakt { margin-bottom: 24px; }
+.klausur-ui .chapter-nav { max-height: calc(100dvh - 105px); overflow-y: auto; }
+.klausur-ui .topic-section h3[id] { scroll-margin-top: 110px; }
+.klausur-ui .topic-section > ol > li { margin: 7px 0; font-size: 14px; line-height: 1.65; }
+@media (max-width: 860px) { .klausur-ui .chapter-nav { max-height: none; overflow-y: visible; } }
+@media (max-width: 610px) { .klausur-ui .knowledge-table th, .klausur-ui .knowledge-table td { padding: 8px; } }
+@media print { .klausur-ui .topic-section { break-inside: auto; } .klausur-ui tr { break-inside: avoid; } }
