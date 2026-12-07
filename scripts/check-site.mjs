@@ -281,3 +281,6 @@ for (const path of ["index.html","analyse.html","mindmap.html","lernen.html","fa
 
 for (const id of ["kompakt","jugendperspektive","entwicklung","fachkraftperspektive","transfermatrix","konzeptgrafik"]) assert(klausurIds.has(id), "Vertiefung fehlt: "+id);
 assert(klausur.includes('href="lernen.html?basis=klausur"') && klausur.includes('href="lernen.html?case=case-probeklausur-180"'), "Klausurtraining direkt erreichbar");
+
+for(const id of ["bedarfsklaerung","fehlercheck"]) assert(klausurIds.has(id), "Klausur-Transferhilfe fehlt: "+id);
+for(const term of ["Drei Zieldimensionen der OKJA","Zwei unterschiedliche Schwellen","Merkhilfe RZPR","§ 42 SGB VIII","§ 1666 BGB"]) assert(klausur.includes(term), "Klausurpräzisierung fehlt: "+term);
