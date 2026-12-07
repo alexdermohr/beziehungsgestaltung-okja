@@ -278,3 +278,6 @@ const klausurIds = ids(klausur);
 for (const id of ["perspektive","theorie","hypothesen","handeln","konzept","schutz","antizipation","lernplan"]) assert(klausurIds.has(id), "Klausurabschnitt fehlt: "+id);
 for (const term of ["Bindung","Orientierung und Kontrolle","Selbstwerterhöhung und Selbstwertschutz","Lustgewinn und Unlustvermeidung","Qualifizieren","Binden","Konsumieren","Partizipieren","Containment","Wirkungsziele","Handlungsziele","180 Minuten"]) assert(klausur.includes(term), "Klausurwissen fehlt: "+term);
 for (const path of ["index.html","analyse.html","mindmap.html","lernen.html","fallwerkstatt.html"]) assert(readFileSync(resolve(root,path),"utf8").includes('href="klausur.html"'), "Klausurzugang fehlt: "+path);
+
+for (const id of ["kompakt","jugendperspektive","entwicklung","fachkraftperspektive","transfermatrix","konzeptgrafik"]) assert(klausurIds.has(id), "Vertiefung fehlt: "+id);
+assert(klausur.includes('href="lernen.html?basis=klausur"') && klausur.includes('href="lernen.html?case=case-probeklausur-180"'), "Klausurtraining direkt erreichbar");
