@@ -15,7 +15,7 @@ export function rate(previous, rating, now=Date.now()){
   return {rating,streak,due:now+days*DAY};
 }
 export function eligible(questions,state,{topic="all",level="all",basis="all",mode="review",now=Date.now()}={}){
-  return questions.filter(q=>(topic==="all"||q.topic===topic)&&(level==="all"||q.level===level)&&(basis==="all"||(basis==="worksheet"&&q.basis==="Klausurblatt LF2/LF6")||(basis==="reader"&&!q.basis)||(basis==="klausur"&&q.basis==="Klausurfokus LF2/LF6"))&&(mode!=="review"||!state.ratings[q.id]||state.ratings[q.id].due<=now))
+  return questions.filter(q=>(topic==="all"||q.topic===topic)&&(level==="all"||q.level===level)&&(basis==="all"||(basis==="worksheet"&&q.basis==="Klausurblatt LF2/LF6")||(basis==="reader"&&!q.basis)||(basis==="klausur"&&(q.klausurFocus===true||q.basis==="Klausurfokus LF2/LF6")))&&(mode!=="review"||!state.ratings[q.id]||state.ratings[q.id].due<=now))
     .sort((a,b)=>(state.ratings[a.id]?.due??0)-(state.ratings[b.id]?.due??0));
 }
 export function counts(questions,state,now=Date.now()){
