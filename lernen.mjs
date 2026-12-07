@@ -1,7 +1,7 @@
 import {questions,cases} from "./data/learning.mjs";
 import {fresh,normalize,rate,eligible,counts} from "./learning-engine.mjs";
 const KEY="okja-pt2-learning-v1";
-const topics={okja:"OKJA",beziehung:"Beziehung",beduerfnisse:"Grundbedürfnisse",kommunikation:"Kommunikation",konzept:"Konzeptentwicklung",praevention:"Prävention",schutz:"Kinderschutz",pruefung:"Prüfungstechnik"};
+const topics={okja:"OKJA",beziehung:"Beziehung",beduerfnisse:"Bedürfnisse und Entwicklung",kommunikation:"Kommunikation",konzept:"Konzeptentwicklung",praevention:"Prävention",schutz:"Kinderschutz",pruefung:"Prüfungstechnik"};
 const sourceNames={operatorenliste:"PT2-Operatorenliste", "pt2-basiskompetenzen":"PT2-Basiskompetenzen", "borg-laufs":"Borg-Laufs", "simon-beziehungsarbeit":"Simon", "schroeder-beziehungsarbeit":"Schröder", "dialogische-haltung":"Dialogische Haltung", "aktives-zuhoeren":"Aktives Zuhören", "sturzenhecker-konzepte":"Sturzenhecker/Deinet und Breede", "agjf-okja":"AGJF", "kvjs-kinderschutz":"KVJS", "pjw-schutzkonzepte":"PJW NRW", "lvr-wissen-was-wirkt":"LVR", "outlaw-okja":"Outlaw", "kinderschutz-krisenintervention":"Kinderschutz und Krisenintervention", "paritaetische-kinder-jugendschutz-2022":"Paritätischer Gesamtverband"};
 const $=id=>document.getElementById(id);
 const element=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
@@ -16,10 +16,13 @@ function save(){
 }
 let mode="review",queue=[],cursor=0,selectedCase=cases[0].id;
 const topicsSelect=$("topic"), levelSelect=$("level"), basisSelect=$("basis");
-const initialBasis=new URLSearchParams(globalThis.location?.search||"").get("basis");
-if(["worksheet","reader"].includes(initialBasis))basisSelect.value=initialBasis;
+const params=new URLSearchParams(globalThis.location?.search||"");
+const initialBasis=params.get("basis"), initialCase=params.get("case");
+if(["worksheet","reader","klausur"].includes(initialBasis))basisSelect.value=initialBasis;
+if(cases.some(c=>c.id===initialCase))selectedCase=initialCase;
 for(const [id,name] of Object.entries(topics))topicsSelect.append(option(name,id));
 for(const c of cases)$("case-select").append(option(c.title,c.id));
+$("case-select").value=selectedCase;
 function refreshStats(){
   const c=counts(questions,state); const box=$("stats");box.replaceChildren();
   for(const [v,label] of [[c.rated+" / "+c.total,"selbst bewertet"],[c.sure+" / "+c.total,"zuletzt sicher"],[c.due,"jetzt fällig"]]){
@@ -27,7 +30,7 @@ function refreshStats(){
   }
 }
 function sourceLine(q){
-  const p=element("p",undefined,"learning-source");p.append("Vertiefen: ",link(topics[q.topic],"analyse.html#"+(q.anchor||q.topic)));if(q.basis){p.append(" · Grundlage: ",link(q.basis,"analyse.html#klausurblatt"));return p}p.append(" · Quellen: ");
+  const p=element("p",undefined,"learning-source");if(q.basis==="Klausurfokus LF2/LF6"){p.append("Vertiefen: ",link(q.basis,"klausur.html#"+q.anchor));return p}p.append("Vertiefen: ",link(topics[q.topic],"analyse.html#"+(q.anchor||q.topic)));if(q.basis){p.append(" · Grundlage: ",link(q.basis,"analyse.html#klausurblatt"));return p}p.append(" · Quellen: ");
   q.sources.forEach((s,i)=>{if(i)p.append(" · ");p.append(link(sourceNames[s]||s,"analyse.html#quelle-"+s))});return p;
 }
 function makeQueue(){
@@ -69,11 +72,12 @@ function examState(id){
 }
 function renderExam(){
   refreshStats();const c=cases.find(x=>x.id===selectedCase)||cases[0];const e=examState(c.id),root=$("exam");root.replaceChildren();
-  root.append(element("h2",c.title),element("p",c.story,"learning-case"),element("p","Bearbeite die fünf Aufgaben in eigenen Worten. Lösungsvorschläge sind zunächst verborgen. Die Operatoren orientieren sich an der PT2-Liste; die Fallaufgaben sind selbst entwickelt.","learning-note"));
+  root.append(element("h2",c.title),element("p",c.story,"learning-case"),element("p","Bearbeite die "+c.tasks.length+" Aufgaben in eigenen Worten. Lösungsvorschläge sind zunächst verborgen. Die Operatoren orientieren sich an der PT2-Liste; die Fallaufgaben sind selbst entwickelt.","learning-note"));
+  if(c.duration)root.append(element("p","Übungszeit: "+c.duration+" Minuten (15 Min. Lesen, 10 Min. Abschlusskontrolle, übrige Zeit bei den Aufgaben). Zeiten und Kriterien sind Lernvorschläge, kein amtlicher Erwartungshorizont.","learning-note"));
   c.tasks.forEach(([op,prompt,answer,criteria],i)=>{
     const task=element("section",undefined,"learning-task");
-    const phase=i<3?"Verstehen und Analysieren":"Entscheiden und Planen";
-    task.append(element("p",phase+" · "+op,"learning-meta"),element("h3",(i+1)+". "+prompt));
+    const meta=c.taskMinutes?op+" · "+c.taskMinutes[i]+" Min.":op;
+    task.append(element("p",meta,"learning-meta"),element("h3",(i+1)+". "+prompt));
     const label=element("label","Deine Antwort");
     const input=element("textarea");input.value=typeof e.drafts[i]==="string"?e.drafts[i]:"";
     input.addEventListener("input",()=>{e.drafts[i]=input.value;delete e.checked[i];select.value="";save();updateStatus();});label.append(input);task.append(label);
@@ -93,4 +97,4 @@ document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",(
 topicsSelect.addEventListener("change",makeQueue);levelSelect.addEventListener("change",makeQueue);basisSelect.addEventListener("change",makeQueue);
 $("case-select").addEventListener("change",e=>{selectedCase=e.target.value;renderExam()});
 $("reset").addEventListener("click",()=>{if(confirm("Alle Lernbewertungen und Texte dieses Lernmodus in diesem Browser löschen?")){state=fresh();save();setMode(mode)}});
-save();setMode(initialBasis==="worksheet"||initialBasis==="reader"?"all":"review");
+save();setMode(cases.some(c=>c.id===initialCase)?"exam":["worksheet","reader","klausur"].includes(initialBasis)?"all":"review");
