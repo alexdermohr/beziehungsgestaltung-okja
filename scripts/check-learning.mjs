@@ -12,13 +12,22 @@ for(const q of questions)for(const key of ["prompt","answer","criteria","operato
 const supplement=questions.filter(q=>q.basis==="Klausurblatt LF2/LF6");
 assert.equal(supplement.length,24);
 assert.deepEqual(eligible(questions,fresh(),{basis:"worksheet",mode:"all"}).map(q=>q.id),supplement.map(q=>q.id));
-assert.equal(eligible(questions,fresh(),{basis:"reader",mode:"all"}).length,questions.length-supplement.length);
+assert.equal(eligible(questions,fresh(),{basis:"reader",mode:"all"}).length,questions.filter(q=>!q.basis).length);
 assert.ok(eligible(questions,fresh(),{basis:"worksheet",topic:"beduerfnisse",mode:"all"}).every(q=>q.basis&&q.topic==="beduerfnisse"));
 const knowledge=readFileSync(new URL("analyse.html",root),"utf8");
 for(const q of supplement){assert.ok(knowledge.includes('id="'+q.anchor+'"'));assert.deepEqual(q.sources,[])}
 assert.ok(cases.some(c=>c.id==="kb-settings"));
 assert.ok(cases.length>=3);
-for(const c of cases){assert.equal(c.tasks.length,5);for(const task of c.tasks)assert.ok(task.every(x=>typeof x==="string"&&x.length>0))}
+for(const c of cases){assert.equal(c.tasks.length,c.duration?4:5);for(const task of c.tasks)assert.ok(task.every(x=>typeof x==="string"&&x.length>0))}
+const focus=questions.filter(q=>q.basis==="Klausurfokus LF2/LF6");
+assert.equal(focus.length,18);
+assert.deepEqual(eligible(questions,fresh(),{basis:"klausur",mode:"all"}).map(q=>q.id),focus.map(q=>q.id));
+const klausur=readFileSync(new URL("klausur.html",root),"utf8");
+for(const q of focus){assert.ok(klausur.includes('id="'+q.anchor+'"'));assert.deepEqual(q.sources,[])}
+const mockExam=cases.find(c=>c.id==="case-probeklausur-180");
+assert.equal(mockExam.duration,180);
+assert.equal(mockExam.taskMinutes.length,mockExam.tasks.length);
+assert.equal(mockExam.taskMinutes.reduce((a,b)=>a+b,25),180);
 for(const name of ["index.html","analyse.html","mindmap.html","fallwerkstatt.html"])assert.ok(readFileSync(new URL(name,root),"utf8").includes('href="lernen.html"'));
 const now=12345678,s=fresh(),q=questions[0];
 assert.equal(counts(questions,s,now).due,questions.length);
@@ -78,3 +87,24 @@ assert.ok(find(ids.exam,cases[1].title));assert.equal(ids.exam.querySelector("te
 ids["case-select"].value=firstCase;ids["case-select"].fire("change");assert.equal(ids.exam.querySelector("textarea").value,"Überarbeitete Analyse");
 ids.reset.fire("click");assert.deepEqual(stored().ratings,{});assert.deepEqual(stored().drafts,{});
 console.log("OK Interaktionssimulation: Abruf, Speichern, Neuladen, Lösung, Selbstbewertung, Filter, Fallwechsel und Reset");
+
+ids["case-select"].value=mockExam.id;ids["case-select"].fire("change");
+assert.equal(descendants(ids.exam).filter(n=>n.tag==="textarea").length,4);
+assert.ok(descendants(ids.exam).some(n=>n.textContent.includes("Übungszeit: 180 Minuten")));
+assert.ok(descendants(ids.exam).some(n=>n.textContent.includes("45 Min.")));
+ids.topic.value="all";ids.level.value="all";ids.basis.value="klausur";modes[1].fire("click");
+assert.ok(find(ids.practice,focus[0].prompt));
+find(ids.practice,"Musterantwort und Kriterien zeigen").fire("click");
+assert.ok(descendants(ids.practice).some(n=>n.href==="klausur.html#entwicklung"));
+globalThis.location={search:"?case=case-probeklausur-180"};
+await import("../lernen.mjs?directExam");
+assert.equal(ids["exam-panel"].hidden,false);
+assert.equal(ids["case-select"].value,mockExam.id);
+assert.equal(descendants(ids.exam).filter(n=>n.tag==="textarea").length,4);
+globalThis.location={search:"?basis=klausur"};
+await import("../lernen.mjs?directFocus");
+assert.equal(ids["practice-panel"].hidden,false);
+assert.equal(ids.basis.value,"klausur");
+assert.ok(find(ids.practice,focus[0].prompt));
+delete globalThis.location;
+console.log("OK Klausurfokus: 18 Aufgaben, Lernlinks, direkter Einstieg und 180-Minuten-Probeklausur");
