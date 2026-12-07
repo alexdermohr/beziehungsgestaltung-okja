@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { runInNewContext } from "node:vm";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const pages = ["index.html", "analyse.html", "fallwerkstatt.html", "mindmap.html", "lernen.html"];
+const pages = ["index.html", "analyse.html", "fallwerkstatt.html", "mindmap.html", "lernen.html", "klausur.html"];
 const sources = JSON.parse(readFileSync(resolve(root, "data/sources.json"), "utf8"));
 const manifest = readFileSync(resolve(root, "quellen/manifest.csv"), "utf8");
 const report = [];
@@ -272,3 +272,9 @@ console.log("OK Klausurblatt: alle 22 Themenblöcke verlinkt");
 const checklist=analysis.match(/<details class="worksheet-checklist">[\s\S]*?<\/details>/)?.[0]||"";
 assert.deepEqual([...checklist.matchAll(/href="#([^"]+)"/g)].map(m=>m[1]),coverage.map(m=>m[2]));
 assert.ok(analysis.includes('href="lernen.html?basis=worksheet"'));
+
+const klausur = readFileSync(resolve(root, "klausur.html"), "utf8");
+const klausurIds = ids(klausur);
+for (const id of ["perspektive","theorie","hypothesen","handeln","konzept","schutz","antizipation","lernplan"]) assert(klausurIds.has(id), "Klausurabschnitt fehlt: "+id);
+for (const term of ["Bindung","Orientierung und Kontrolle","Selbstwerterhöhung und Selbstwertschutz","Lustgewinn und Unlustvermeidung","Qualifizieren","Binden","Konsumieren","Partizipieren","Containment","Wirkungsziele","Handlungsziele","180 Minuten"]) assert(klausur.includes(term), "Klausurwissen fehlt: "+term);
+for (const path of ["index.html","analyse.html","mindmap.html","lernen.html","fallwerkstatt.html"]) assert(readFileSync(resolve(root,path),"utf8").includes('href="klausur.html"'), "Klausurzugang fehlt: "+path);
