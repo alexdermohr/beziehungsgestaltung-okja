@@ -2,6 +2,7 @@
 export const questions = [
   {
     "id": "q01",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -28,6 +29,7 @@ export const questions = [
   },
   {
     "id": "q03",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Beschreiben (I–II)",
@@ -53,6 +55,7 @@ export const questions = [
   },
   {
     "id": "q05",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -90,6 +93,7 @@ export const questions = [
   },
   {
     "id": "q08",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erklären (II)",
@@ -127,6 +131,7 @@ export const questions = [
   },
   {
     "id": "q11",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -177,6 +182,7 @@ export const questions = [
   },
   {
     "id": "q15",
+    "klausurFocus": true,
     "topic": "kommunikation",
     "level": "Wissen",
     "operator": "Erklären (II)",
@@ -216,6 +222,7 @@ export const questions = [
   },
   {
     "id": "q18",
+    "klausurFocus": true,
     "topic": "kommunikation",
     "level": "Transfer",
     "operator": "Erörtern (III)",
@@ -346,6 +353,7 @@ export const questions = [
   },
   {
     "id": "q28",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Definieren (I)",
@@ -359,6 +367,7 @@ export const questions = [
   },
   {
     "id": "q29",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -371,6 +380,7 @@ export const questions = [
   },
   {
     "id": "q30",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Transfer",
     "operator": "Analysieren (II–III)",
@@ -384,6 +394,7 @@ export const questions = [
   },
   {
     "id": "q31",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Beschreiben (I–II)",
@@ -397,6 +408,7 @@ export const questions = [
   },
   {
     "id": "q32",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Erklären (II)",
@@ -447,6 +459,7 @@ export const questions = [
   },
   {
     "id": "q36",
+    "klausurFocus": true,
     "topic": "pruefung",
     "level": "Wissen",
     "operator": "Nennen (I)",
@@ -487,6 +500,7 @@ export const questions = [
 ,
 {
     "id": "kb01",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -499,6 +513,7 @@ export const questions = [
   },
   {
     "id": "kb02",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -511,6 +526,7 @@ export const questions = [
   },
   {
     "id": "kb03",
+    "klausurFocus": true,
     "topic": "beduerfnisse",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -535,6 +551,7 @@ export const questions = [
   },
   {
     "id": "kb05",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Transfer",
     "operator": "Analysieren",
@@ -547,6 +564,7 @@ export const questions = [
   },
   {
     "id": "kb06",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -559,6 +577,7 @@ export const questions = [
   },
   {
     "id": "kb07",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -571,6 +590,7 @@ export const questions = [
   },
   {
     "id": "kb08",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -583,6 +603,7 @@ export const questions = [
   },
   {
     "id": "kb09",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Transfer",
     "operator": "Entwickeln",
@@ -595,6 +616,7 @@ export const questions = [
   },
   {
     "id": "kb10",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -607,6 +629,7 @@ export const questions = [
   },
   {
     "id": "kb11",
+    "klausurFocus": true,
     "topic": "beziehung",
     "level": "Wissen",
     "operator": "Erläutern",
@@ -679,6 +702,7 @@ export const questions = [
   },
   {
     "id": "kb17",
+    "klausurFocus": true,
     "topic": "schutz",
     "level": "Wissen",
     "operator": "Nennen",
@@ -703,6 +727,7 @@ export const questions = [
   },
   {
     "id": "kb19",
+    "klausurFocus": true,
     "topic": "okja",
     "level": "Wissen",
     "operator": "Nennen",
@@ -739,6 +764,7 @@ export const questions = [
   },
   {
     "id": "kb22",
+    "klausurFocus": true,
     "topic": "pruefung",
     "level": "Wissen",
     "operator": "Erläutern",
