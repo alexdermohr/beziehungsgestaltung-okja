@@ -21,7 +21,9 @@ assert.ok(cases.length>=3);
 for(const c of cases){assert.equal(c.tasks.length,c.duration?4:5);for(const task of c.tasks)assert.ok(task.every(x=>typeof x==="string"&&x.length>0))}
 const focus=questions.filter(q=>q.basis==="Klausurfokus LF2/LF6");
 assert.equal(focus.length,18);
-assert.deepEqual(eligible(questions,fresh(),{basis:"klausur",mode:"all"}).map(q=>q.id),focus.map(q=>q.id));
+const focusAll=questions.filter(q=>q.klausurFocus===true||q.basis==="Klausurfokus LF2/LF6");
+assert.equal(focusAll.length,44);
+assert.deepEqual(eligible(questions,fresh(),{basis:"klausur",mode:"all"}).map(q=>q.id),focusAll.map(q=>q.id));
 const klausur=readFileSync(new URL("klausur.html",root),"utf8");
 for(const q of focus){assert.ok(klausur.includes('id="'+q.anchor+'"'));assert.deepEqual(q.sources,[])}
 const mockExam=cases.find(c=>c.id==="case-probeklausur-180");
@@ -93,6 +95,8 @@ assert.equal(descendants(ids.exam).filter(n=>n.tag==="textarea").length,4);
 assert.ok(descendants(ids.exam).some(n=>n.textContent.includes("Übungszeit: 180 Minuten")));
 assert.ok(descendants(ids.exam).some(n=>n.textContent.includes("45 Min.")));
 ids.topic.value="all";ids.level.value="all";ids.basis.value="klausur";modes[1].fire("click");
+assert.ok(find(ids.practice,focusAll[0].prompt));
+for(let i=0;i<focusAll.indexOf(focus[0]);i++)find(ids.practice,"Überspringen").fire("click");
 assert.ok(find(ids.practice,focus[0].prompt));
 find(ids.practice,"Musterantwort und Kriterien zeigen").fire("click");
 assert.ok(descendants(ids.practice).some(n=>n.href==="klausur.html#entwicklung"));
@@ -105,6 +109,6 @@ globalThis.location={search:"?basis=klausur"};
 await import("../lernen.mjs?directFocus");
 assert.equal(ids["practice-panel"].hidden,false);
 assert.equal(ids.basis.value,"klausur");
-assert.ok(find(ids.practice,focus[0].prompt));
+assert.ok(find(ids.practice,focusAll[0].prompt));
 delete globalThis.location;
-console.log("OK Klausurfokus: 18 Aufgaben, Lernlinks, direkter Einstieg und 180-Minuten-Probeklausur");
+console.log("OK Klausurfokus: 44 Aufgaben (18 neu), Lernlinks, direkter Einstieg und 180-Minuten-Probeklausur");
